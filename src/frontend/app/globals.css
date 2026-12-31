@@ -1,0 +1,200 @@
+@import "tailwindcss";
+@import "../node_modules/tw-animate-css/dist/tw-animate.css";
+@import "../components/ui/ui.css";
+@import "../components/layout/app-shell.css";
+
+/* Bảng màu dự án.
+   Trước đây giao diện dùng 219 mã hex rời rạc cho chỉ 54 màu mà mắt thường
+   phân biệt được — riêng một cụm có 77 biến thể gần như giống hệt nhau.
+   Thang dưới đây neo vào các màu gốc đã đặt tên (primary #276658,
+   primary-dark #1b4d42, muted #64736a, border #e6ece8).
+
+   Khai trong @theme nên Tailwind v4 vừa sinh utility (bg-brand-700,
+   text-ink-600...) vừa expose biến --color-* cho CSS đang có. */
+@theme {
+  /* Thương hiệu — xanh lá, 188/250 lần dùng màu của toàn app */
+  --color-brand-50: #f7faf8;
+  --color-brand-100: #edf5ef;
+  --color-brand-200: #dbe5de;
+  --color-brand-300: #b7cebe;
+  --color-brand-400: #83a692;
+  --color-brand-500: #5e8c70;
+  --color-brand-600: #49704f;
+  --color-brand-700: #276658;
+  --color-brand-800: #1b4d42;
+  --color-brand-900: #163a31;
+
+  /* Trung tính ngả xanh — nền, viền, chữ phụ */
+  --color-ink-50: #f6f8fa;
+  --color-ink-100: #eef2ef;
+  --color-ink-200: #e6ece8;
+  --color-ink-300: #cdd6d0;
+  --color-ink-500: #8a978e;
+  --color-ink-600: #64736a;
+  --color-ink-800: #3d4a43;
+  --color-ink-900: #263c30;
+
+  /* Trạng thái */
+  --color-danger-50: #fdeeec;
+  --color-danger-500: #c94a4a;
+  --color-danger-700: #8f2f2f;
+
+  --color-warning-50: #fff7e8;
+  --color-warning-500: #b98900;
+  --color-warning-700: #7a5c1f;
+
+  --color-info-50: #eaf1f6;
+  --color-info-500: #5b7fa6;
+  --color-info-700: #3c5a7a;
+
+  --color-clay-50: #fdf1e9;
+  --color-clay-500: #b0714e;
+  --color-clay-700: #7d4f35;
+
+  --color-accent-500: #806698;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-background: var(--color-ink-50);
+  --color-foreground: var(--color-ink-900);
+  --color-primary: var(--color-brand-700);
+  --color-primary-foreground: #fff;
+  --color-secondary: var(--color-brand-100);
+  --color-secondary-foreground: var(--color-brand-800);
+  --color-accent: var(--color-brand-100);
+  --color-accent-foreground: var(--color-brand-800);
+  --color-destructive: var(--color-danger-500);
+  --color-destructive-foreground: #fff;
+  --color-input: var(--color-brand-200);
+  --color-ring: var(--color-brand-400);
+  --animate-text-caret: text-caret 1s step-end infinite;
+}
+
+@keyframes text-caret {
+  50% {
+    opacity: 0;
+  }
+}
+
+:root {
+  /* Bí danh cho CSS cũ — đọc từ đúng một nguồn ở @theme */
+  --background: var(--color-ink-50);
+  --foreground: var(--color-ink-900);
+  --primary: var(--color-brand-700);
+  --primary-dark: var(--color-brand-800);
+  --muted: var(--color-ink-600);
+  --border: var(--color-ink-200);
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.6;
+}
+
+button {
+  font: inherit;
+}
+
+button,
+a,
+summary {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+summary {
+  cursor: pointer;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a,
+summary {
+  transition:
+    color 150ms,
+    background-color 150ms,
+    border-color 150ms;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+:focus-visible {
+  outline: 3px solid #8cbfaf;
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 20px;
+  line-height: 1.45;
+  letter-spacing: -0.25px;
+  font-weight: 650;
+}
+
+h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  h1 {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,212 @@
+.welcome-film {
+  position: relative;
+  isolation: isolate;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: clip;
+  background: var(--color-brand-900);
+  color: #fff;
+  padding: 30px 48px;
+}
+.welcome-backdrop {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  animation: film-pan 50s linear both;
+}
+.film-backdrop-image {
+  position: absolute;
+  inset: 0;
+  background-position: center 48%;
+  background-size: cover;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.film-backdrop-image.active { opacity: 1; }
+.welcome-film::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #08241ff0 0%, #08241fc9 55%, #08241faa 100%);
+}
+.film-header, .film-footer { width: min(100%, 1200px); margin: 0 auto; }
+.film-header { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.film-header .brand-logo { width: 58px; height: 58px; }
+.film-header .film-skip { gap: 10px; color: #fff; font-size: 12px; min-height: 44px; }
+.film-header .film-skip:hover { background: #ffffff1a; color: #fff; }
+.film-main {
+  position: relative;
+  width: min(100%, 1100px);
+  margin: auto;
+  padding: 55px 64px;
+}
+.film-main:focus { outline: none; }
+.film-main .film-previous, .film-main .film-next {
+  position: fixed;
+  z-index: 2;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+}
+.film-main .film-previous { inset-inline-start: 24px; }
+.film-main .film-next { inset-inline-end: 24px; }
+.film-main .film-previous:hover, .film-main .film-next:hover { background: #ffffff1a; color: #fff; }
+.film-scene { animation: film-reveal 700ms ease-out both; }
+.film-caption { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #d6e9de; margin-bottom: 24px; }
+.film-scene h1 {
+  max-width: 1000px;
+  font-size: clamp(42px, 5.4vw, 76px);
+  font-weight: 550;
+  letter-spacing: -2.7px;
+  line-height: 1.2;
+  min-height: 2.4em;
+}
+.scene-0 .film-scene h1 { min-height: 1.3em; }
+.film-description {
+  max-width: 650px;
+  color: #e0ece6;
+  font-size: 17px;
+  line-height: 1.85;
+  margin-top: 24px;
+  min-height: 3.7em;
+}
+.scene-0 .film-description { min-height: 1.85em; }
+.film-signature { color: #c3decf; font-size: 22px; margin-top: 18px; }
+.film-companions, .film-milestones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 750px;
+  padding: 0;
+  margin: 34px 0 0;
+  list-style: none;
+}
+.film-companions > span { font-size: 18px; }
+.film-companions small { display: block; font-size: 12px; color: #c3decf; margin-top: 5px; }
+.film-milestones li { border-top: 1px solid #ffffff4d; padding-top: 15px; }
+.film-milestones span { display: block; color: #c3decf; font-size: 12px; }
+.film-milestones strong { display: block; font-size: 22px; font-weight: 550; margin-top: 5px; }
+.film-milestones p { font-size: 12px; line-height: 1.75; color: #e0ece6; margin-top: 6px; }
+.film-reasons { list-style: none; padding: 0; margin: 25px 0 0; max-width: 730px; }
+.film-reasons li { display: grid; grid-template-columns: 190px 1fr; gap: 22px; padding: 12px 0; border-top: 1px solid #ffffff30; }
+.film-reasons strong { font-weight: 550; font-size: 15px; }
+.film-reasons span { font-size: 13px; line-height: 1.75; color: #e0ece6; }
+.film-timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.film-timeline > button { text-align: left; border: 0; background: none; color: #c3decf; padding: 12px 0; }
+.film-timeline > button.active { color: #fff; }
+.film-track { display: block; height: 3px; border-radius: 3px; overflow: hidden; background: #ffffff30; }
+.film-track > span { display: block; height: 100%; background: #fff; transform-origin: left; }
+.film-track-label { display: block; margin-top: 10px; font-size: 11px; }
+.film-controls { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 12px; }
+.film-controls .film-start { min-height: 44px; gap: 8px; font-size: 12px; background: #fff; color: var(--color-brand-900); padding: 0 20px; }
+.film-controls .film-start:hover { background: #d6e9de; }
+.film-position, .film-help { font-size: 11px; color: #c3decf; }
+.film-position { min-width: 120px; font-variant-numeric: tabular-nums; }
+.film-help { min-width: 120px; text-align: right; }
+.scene-4 .welcome-backdrop { animation-play-state: paused; }
+.scene-4 .film-main { width: min(100%, 1200px); padding-block: 35px; }
+.scene-4 .film-scene h1 { font-size: clamp(32px, 3.8vw, 52px); min-height: 1.2em; letter-spacing: -1.7px; }
+.scene-4 .film-description { max-width: 780px; min-height: 0; font-size: 15px; margin-top: 16px; }
+.film-roadmap { margin-top: 34px; }
+.film-roadmap > ol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.film-roadmap > ol > li { position: relative; }
+.film-roadmap > ol > li::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 100%;
+  height: 1px;
+  background: #ffffff4d;
+}
+.film-roadmap > ol > li:last-child::before { display: none; }
+.film-roadmap > ol > li.done::before { background: #c3decf; }
+.film-roadmap button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 0 12px 8px 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  color: #e0ece6;
+}
+.film-roadmap-marker {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  background: #163a31;
+  color: #fff;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+.film-roadmap .selected .film-roadmap-marker { background: #fff; color: var(--color-brand-900); box-shadow: 0 0 0 5px #ffffff1a; }
+.film-roadmap .done .film-roadmap-marker { border-color: #c3decf; color: #c3decf; }
+.film-roadmap .done.selected .film-roadmap-marker { color: var(--color-brand-900); }
+.film-roadmap-days { font-size: 11px; color: #c3decf; }
+.film-roadmap button strong { font-size: 15px; font-weight: 550; margin-top: 5px; }
+.film-roadmap .selected button strong { color: #fff; }
+.film-roadmap-current { color: #c3decf; font-size: 10px; margin-top: 6px; }
+.film-roadmap-hint { display: none; }
+.film-phase-detail { display: grid; grid-template-columns: 1.1fr 1fr; gap: 42px; min-height: 180px; margin-top: 24px; padding-top: 24px; border-top: 1px solid #ffffff30; }
+.film-phase-detail h2 { font-size: 22px; font-weight: 550; color: #fff; }
+.film-phase-detail p { font-size: 13px; color: #e0ece6; line-height: 1.8; margin-top: 9px; }
+.film-phase-detail ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.film-phase-detail li { display: flex; gap: 9px; font-size: 12px; color: #e0ece6; margin-top: 5px; }
+.film-phase-reason { border-left: 1px solid #ffffff30; padding-left: 30px; }
+.film-phase-reason h3 { font-size: 13px; color: #fff; font-weight: 550; }
+.film-phase-reason small { display: block; color: #c3decf; font-size: 11px; line-height: 1.7; margin-top: 14px; }
+@keyframes film-pan { from { transform: scale(1.04); } to { transform: scale(1.14); } }
+@keyframes film-reveal { from { opacity: 0; filter: blur(5px); } to { opacity: 1; filter: blur(0); } }
+@media (max-width: 767px) {
+  .welcome-film { padding: 22px 20px; }
+  .film-header .brand-logo { width: 48px; height: 48px; }
+  .film-header .film-skip { font-size: 10px; padding: 8px; }
+  .film-main { padding: 40px 52px; }
+  .film-main .film-previous { inset-inline-start: 4px; }
+  .film-main .film-next { inset-inline-end: 4px; }
+  .film-caption { font-size: 11px; margin-bottom: 20px; }
+  .film-scene h1 { font-size: clamp(32px, 8vw, 44px); letter-spacing: -1.2px; }
+  .film-description { font-size: 14px; margin-top: 20px; }
+  .film-signature { font-size: 18px; }
+  .film-companions, .film-milestones { gap: 16px; margin-top: 25px; }
+  .film-companions > span, .film-milestones strong { font-size: 16px; }
+  .film-companions small, .film-milestones p { font-size: 11px; }
+  .film-milestones span { font-size: 10px; }
+  .film-reasons li { grid-template-columns: 1fr; gap: 4px; padding: 10px 0; }
+  .film-reasons strong { font-size: 13px; }
+  .film-reasons span { font-size: 12px; }
+  .film-timeline { gap: 7px; }
+  .film-track-label { font-size: 9px; }
+  .film-controls { flex-wrap: wrap; }
+  .film-position { min-width: auto; }
+  .film-controls .film-start { padding: 0 14px; }
+  .film-help { width: 100%; text-align: center; }
+  .scene-4 .film-main { padding-block: 28px; }
+  .scene-4 .film-scene h1 { letter-spacing: -1px; }
+  .scene-4 .film-description { font-size: 13px; }
+  .film-roadmap { margin-top: 26px; }
+  .film-roadmap > ol { grid-template-columns: repeat(5, minmax(120px, 1fr)); overflow-x: auto; padding: 6px 0 10px; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: #ffffff66 transparent; }
+  .film-roadmap > ol > li { scroll-snap-align: start; }
+  .film-roadmap button strong { font-size: 13px; }
+  .film-roadmap-hint { display: block; color: #c3decf; font-size: 10px; margin-top: 8px; }
+  .film-phase-detail { grid-template-columns: 1fr; gap: 18px; margin-top: 18px; padding-top: 18px; }
+  .film-phase-detail h2 { font-size: 20px; }
+  .film-phase-reason { border-left: 0; padding-left: 0; border-top: 1px solid #ffffff30; padding-top: 16px; }
+}

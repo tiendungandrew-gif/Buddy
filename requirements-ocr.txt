@@ -1,0 +1,4 @@
+# Separate Python 3.11 x64 environment; the application's Python may be newer.
+paddleocr==3.3.2
+paddlepaddle==3.2.2
+Pillow>=11,<13

@@ -1,0 +1,18 @@
+{
+  "backend": {
+    "status": 200,
+    "seconds": 0.06134590000147
+  },
+  "frontend": {
+    "status": 200,
+    "seconds": 1.3125934000127017
+  },
+  "frontend_login": {
+    "status": 200,
+    "role": "hr"
+  },
+  "frontend_session": {
+    "status": 200,
+    "role": "hr"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "SIM-HR",
+    "name": "SIM-HR (giả lập)",
+    "channel": "simulation://contacts/SIM-HR"
+  },
+  {
+    "id": "SIM-EDU",
+    "name": "SIM-EDU (giả lập)",
+    "channel": "simulation://contacts/SIM-EDU"
+  },
+  {
+    "id": "SIM-IT",
+    "name": "SIM-IT (giả lập)",
+    "channel": "simulation://contacts/SIM-IT"
+  },
+  {
+    "id": "SIM-MENTOR",
+    "name": "SIM-MENTOR (giả lập)",
+    "channel": "simulation://contacts/SIM-MENTOR"
+  },
+  {
+    "id": "SIM-TRAINING",
+    "name": "SIM-TRAINING (giả lập)",
+    "channel": "simulation://contacts/SIM-TRAINING"
+  },
+  {
+    "id": "SIM-REVIEWER",
+    "name": "SIM-REVIEWER (giả lập)",
+    "channel": "simulation://contacts/SIM-REVIEWER"
+  },
+  {
+    "id": "SIM-Y-IT",
+    "name": "SIM-Y-IT (giả lập)",
+    "channel": "simulation://contacts/SIM-Y-IT"
+  }
+]

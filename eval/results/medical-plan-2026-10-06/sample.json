@@ -1,0 +1,71 @@
+{
+  "fixture": "synthetic nurse/Khoa Noi; not approved hospital policy",
+  "model": "llama3.1:latest",
+  "draft_items": [
+    {
+      "source_key": "rules",
+      "origin": "requirement",
+      "title": "Đọc nội quy",
+      "description": "Việc cần làm: Đọc nội quy\n\nCách thực hiện:\n1. Xem hướng dẫn đã được đơn vị duyệt; nếu chưa rõ cách thực hiện, hỏi người phụ trách.\n2. Đọc bản nội quy được HR phát hành; hỏi HR nếu chưa rõ.\n3. Cập nhật kết quả tại mục này theo thao tác bên dưới.\n\nNgười phụ trách: HR\nHạn hoàn thành: Ngày bắt đầu nhận việc\n\nBằng chứng / thao tác: Tự xác nhận đã thực hiện mục này trên lộ trình; không cần tự tạo giấy tờ.\n\nĐiều kiện hoàn thành: Nhân viên xác nhận đã thực hiện; xác nhận đã đọc không đồng nghĩa đạt năng lực thực hành.",
+      "phase": "day1",
+      "offset_days": 0,
+      "owner_role": "hr",
+      "verify_by": "self",
+      "action_type": "check",
+      "required": true,
+      "weight": 1,
+      "topic_key": null,
+      "sort_order": 0,
+      "rationale": {
+        "reason": "Bắt buộc người mới phải đọc nội quy để hiểu quy trình làm việc.",
+        "cv_quote": null,
+        "mode": "standard",
+        "requirement_source": null
+      }
+    },
+    {
+      "source_key": "safety",
+      "origin": "requirement",
+      "title": "Hoàn thành khóa đào tạo an toàn",
+      "description": "Việc cần làm: Hoàn thành khóa đào tạo an toàn\n\nCách thực hiện:\n1. Xem hướng dẫn đã được đơn vị duyệt; nếu chưa rõ cách thực hiện, hỏi người phụ trách.\n2. Tham gia khóa được đơn vị giao; hệ thống ghi nhận kết quả theo tiêu chí đã duyệt.\n3. Cập nhật kết quả tại mục này theo thao tác bên dưới.\n\nNgười phụ trách: HR\nHạn hoàn thành: Sau ngày bắt đầu 7 ngày\n\nBằng chứng / thao tác: Kết quả được hệ thống ghi nhận; nếu chưa cập nhật, báo người phụ trách.\n\nĐiều kiện hoàn thành: Hệ thống xác nhận kết quả theo yêu cầu đã duyệt; đọc tài liệu chưa đủ để hoàn thành.",
+      "phase": "week1",
+      "offset_days": 7,
+      "owner_role": "hr",
+      "verify_by": "system",
+      "action_type": "system",
+      "required": true,
+      "weight": 1,
+      "topic_key": null,
+      "sort_order": 0,
+      "rationale": {
+        "reason": "Người mới cần được đào tạo an toàn để đảm bảo an toàn cho bản thân và người khác.",
+        "cv_quote": null,
+        "mode": "standard",
+        "requirement_source": null
+      }
+    },
+    {
+      "source_key": "handover",
+      "origin": "requirement",
+      "title": "Đánh giá bàn giao ca dưới giám sát",
+      "description": "Việc cần làm: Đánh giá bàn giao ca dưới giám sát\n\nCách thực hiện:\n1. Xem hướng dẫn đã được đơn vị duyệt; nếu chưa rõ cách thực hiện, hỏi người phụ trách.\n2. Quan sát người hướng dẫn; thực hiện theo quy trình bàn giao ca được khoa duyệt; người hướng dẫn đánh giá theo mẫu của khoa.\n3. Cập nhật kết quả tại mục này theo thao tác bên dưới.\n\nNgười phụ trách: Người hướng dẫn được phân công\nHạn hoàn thành: Sau ngày bắt đầu 7 ngày\n\nBằng chứng / thao tác: Ghi việc đã làm, thời điểm và người hướng dẫn; chỉ đính kèm tài liệu khi được yêu cầu.\n\nĐiều kiện hoàn thành: Người có thẩm quyền kiểm tra và xác nhận đạt; nếu chưa đạt, trao đổi nội dung bổ sung và lịch đánh giá lại.",
+      "phase": "week1",
+      "offset_days": 7,
+      "owner_role": "mentor",
+      "verify_by": "approver",
+      "action_type": "evidence",
+      "required": true,
+      "weight": 1,
+      "topic_key": null,
+      "sort_order": 0,
+      "rationale": {
+        "reason": "Người mới cần được giám sát và đánh giá bàn giao ca để đảm bảo hiểu quy trình làm việc.",
+        "cv_quote": null,
+        "mode": "standard",
+        "requirement_source": null
+      }
+    }
+  ],
+  "rejected": [],
+  "flags": []
+}

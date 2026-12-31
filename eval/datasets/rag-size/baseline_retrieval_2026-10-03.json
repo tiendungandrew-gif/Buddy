@@ -1,0 +1,245 @@
+{
+  "run_at": "2026-10-03T13:09:38.974877+00:00",
+  "embedding_model": "local:AITeamVN/Vietnamese_Embedding_v2",
+  "embedding_dimensions": 1024,
+  "llm_answers_evaluated": false,
+  "imports": [
+    {
+      "status": "indexed",
+      "chunks": 16,
+      "excluded": [
+        {
+          "record_id": "BX-ACCESS-OLD",
+          "reason": "not_eligible_for_namespace"
+        },
+        {
+          "record_id": "BX-ACCESS-FUTURE",
+          "reason": "not_eligible_for_namespace"
+        },
+        {
+          "record_id": "BX-DRAFT",
+          "reason": "not_eligible_for_namespace"
+        },
+        {
+          "record_id": "BX-INJECTION",
+          "reason": "not_eligible_for_namespace"
+        }
+      ],
+      "fingerprint": "b480e44710366dd60a751a2119a6e594bdedd4d85b16ef450273453282f974c9"
+    },
+    {
+      "status": "unchanged",
+      "chunks": 16,
+      "fingerprint": "b480e44710366dd60a751a2119a6e594bdedd4d85b16ef450273453282f974c9"
+    }
+  ],
+  "results": [
+    {
+      "id": "E001",
+      "expected": [
+        "BX-START"
+      ],
+      "retrieved": [
+        "BX-START",
+        "BX-ACCESS",
+        "BX-REMINDER"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E002",
+      "expected": [
+        "BX-STUDENT"
+      ],
+      "retrieved": [
+        "BX-STUDENT",
+        "BX-STUDENT-ABSENCE",
+        "BX-STUDENT-ACCESS"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E003",
+      "expected": [
+        "BX-PLAN"
+      ],
+      "retrieved": [
+        "BX-PLAN",
+        "BX-TRAINING"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E004",
+      "expected": [
+        "BX-VERIFY"
+      ],
+      "retrieved": [
+        "BX-VERIFY",
+        "BX-PLAN",
+        "BX-PRIVACY"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E005",
+      "expected": [
+        "BX-VERIFY"
+      ],
+      "retrieved": [
+        "BX-VERIFY",
+        "BX-ACCESS",
+        "BX-ACCESS-SLA"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E006",
+      "expected": [
+        "BX-ACCESS"
+      ],
+      "retrieved": [
+        "BX-ACCESS",
+        "BX-ACCESS-SLA",
+        "BX-START"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E007",
+      "expected": [
+        "BX-STUDENT-ACCESS"
+      ],
+      "retrieved": [
+        "BX-STUDENT-ACCESS",
+        "BX-PLAN",
+        "BX-STUDENT"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E008",
+      "expected": [
+        "BX-ACCESS-SLA"
+      ],
+      "retrieved": [
+        "BX-ACCESS-SLA",
+        "BX-ACCESS",
+        "BX-REVIEW"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E009",
+      "expected": [
+        "BY-ACCESS"
+      ],
+      "retrieved": [
+        "BY-ACCESS"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E010",
+      "expected": [
+        "BX-LEAVE"
+      ],
+      "retrieved": [
+        "BX-LEAVE",
+        "BX-REMINDER",
+        "BX-PLAN"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E011",
+      "expected": [
+        "BX-STUDENT-ABSENCE"
+      ],
+      "retrieved": [
+        "BX-STUDENT-ABSENCE",
+        "BX-STUDENT",
+        "BX-STUDENT-ACCESS"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E012",
+      "expected": [
+        "BX-TRANSFER"
+      ],
+      "retrieved": [
+        "BX-TRANSFER",
+        "BX-VERIFY",
+        "BX-CONFLICT"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E013",
+      "expected": [
+        "BX-CONFLICT"
+      ],
+      "retrieved": [
+        "BX-CONFLICT",
+        "BX-TRANSFER",
+        "BX-TRAINING"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E014",
+      "expected": [
+        "BX-REMINDER"
+      ],
+      "retrieved": [
+        "BX-REMINDER",
+        "BX-REVIEW",
+        "BX-ACCESS-SLA"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E015",
+      "expected": [
+        "BX-REVIEW"
+      ],
+      "retrieved": [
+        "BX-REVIEW",
+        "BX-STUDENT-ACCESS",
+        "BX-VERIFY"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E016",
+      "expected": [
+        "BX-TRAINING"
+      ],
+      "retrieved": [
+        "BX-TRAINING",
+        "BX-CONFLICT",
+        "BX-VERIFY"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E028",
+      "expected": [
+        "BX-STUDENT-ABSENCE"
+      ],
+      "retrieved": [
+        "BX-STUDENT-ABSENCE",
+        "BX-STUDENT-ACCESS",
+        "BX-STUDENT"
+      ],
+      "recall_at_3": 1.0
+    }
+  ],
+  "status": "completed",
+  "mean_recall_at_3": 1.0,
+  "limits": [
+    "Small fictional set written by the corpus author; not independent user validation.",
+    "Retrieval only: no LLM factuality or plan-quality judgement."
+  ]
+}

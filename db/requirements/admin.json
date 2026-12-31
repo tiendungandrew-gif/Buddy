@@ -1,0 +1,24 @@
+{
+  "name": "Hành chính",
+  "position": null,
+  "department": "Hành chính",
+  "contract_type": null,
+  "source": {
+    "kind": "db",
+    "input": "documents/doc_chunks",
+    "organization": null,
+    "audience": null,
+    "department": "Hành chính",
+    "position": null,
+    "topics": [
+      "dao-tao-boi-duong-nhan-su"
+    ],
+    "as_of": "2026-10-03",
+    "documents": [
+      "1b0a9271-4e26-416a-8ffe-3b72e3dfebbf"
+    ]
+  },
+  "reviewed_by": null,
+  "items": [],
+  "rejected": []
+}

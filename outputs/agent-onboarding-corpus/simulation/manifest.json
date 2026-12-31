@@ -1,0 +1,18 @@
+{
+  "dataset": "P145-HOSPITAL-X-SIM",
+  "version": "1.0",
+  "synthetic": true,
+  "as_of": "2026-09-30",
+  "counts": {
+    "documents": 20,
+    "profiles": 5,
+    "templates": 3,
+    "evaluation_cases": 30
+  },
+  "limitations": [
+    "Không phải chính sách bệnh viện thật",
+    "Không chứng minh độ chính xác lâm sàng",
+    "Không có dữ liệu bệnh nhân",
+    "Không nạp vào PostgreSQL sản xuất"
+  ]
+}

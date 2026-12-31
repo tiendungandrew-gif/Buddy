@@ -1,0 +1,211 @@
+[
+  {
+    "id": "TPL-nurse",
+    "organization": "BX",
+    "role": "nurse",
+    "version": "1",
+    "synthetic": true,
+    "items": [
+      {
+        "id": "nurse-READ",
+        "title": "Đọc nội quy",
+        "verify_by": "self",
+        "due_offset_calendar_days": 0,
+        "requires": [],
+        "required": true,
+        "owner": "SIM-TRAINING",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "nurse-ORIENT",
+        "title": "Gặp người hướng dẫn",
+        "verify_by": "approver",
+        "due_offset_calendar_days": 0,
+        "requires": [],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "nurse-COURSE",
+        "title": "Hoàn thành khóa đào tạo an toàn",
+        "verify_by": "system",
+        "due_offset_calendar_days": 2,
+        "requires": [
+          "nurse-READ"
+        ],
+        "required": true,
+        "owner": "SIM-TRAINING",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "nurse-PRACTICE",
+        "title": "Xác nhận thực hành theo hướng dẫn",
+        "verify_by": "approver",
+        "due_offset_calendar_days": 4,
+        "requires": [
+          "nurse-COURSE",
+          "nurse-ORIENT"
+        ],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "nurse-ACCOUNT",
+        "title": "Nhận tài khoản thực hành",
+        "verify_by": "system",
+        "due_offset_calendar_days": 2,
+        "requires": [
+          "nurse-READ"
+        ],
+        "required": true,
+        "owner": "SIM-IT",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "nurse-REVIEW",
+        "title": "Đánh giá cuối đợt",
+        "verify_by": "approver",
+        "due_offset_calendar_days": null,
+        "requires": [
+          "nurse-ORIENT"
+        ],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_90_calendar_days"
+      }
+    ]
+  },
+  {
+    "id": "TPL-admin",
+    "organization": "BX",
+    "role": "admin",
+    "version": "1",
+    "synthetic": true,
+    "items": [
+      {
+        "id": "admin-READ",
+        "title": "Đọc nội quy",
+        "verify_by": "self",
+        "due_offset_calendar_days": 0,
+        "requires": [],
+        "required": true,
+        "owner": "SIM-TRAINING",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "admin-ORIENT",
+        "title": "Gặp người hướng dẫn",
+        "verify_by": "approver",
+        "due_offset_calendar_days": 0,
+        "requires": [],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "admin-COURSE",
+        "title": "Hoàn thành khóa đào tạo an toàn",
+        "verify_by": "system",
+        "due_offset_calendar_days": 2,
+        "requires": [
+          "admin-READ"
+        ],
+        "required": true,
+        "owner": "SIM-TRAINING",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "admin-REVIEW",
+        "title": "Đánh giá cuối đợt",
+        "verify_by": "approver",
+        "due_offset_calendar_days": null,
+        "requires": [
+          "admin-ORIENT"
+        ],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_90_calendar_days"
+      }
+    ]
+  },
+  {
+    "id": "TPL-student",
+    "organization": "BX",
+    "role": "student",
+    "version": "1",
+    "synthetic": true,
+    "items": [
+      {
+        "id": "student-READ",
+        "title": "Đọc nội quy",
+        "verify_by": "self",
+        "due_offset_calendar_days": 0,
+        "requires": [],
+        "required": true,
+        "owner": "SIM-TRAINING",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "student-ORIENT",
+        "title": "Gặp người hướng dẫn",
+        "verify_by": "approver",
+        "due_offset_calendar_days": 0,
+        "requires": [],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "student-COURSE",
+        "title": "Hoàn thành khóa đào tạo an toàn",
+        "verify_by": "system",
+        "due_offset_calendar_days": 2,
+        "requires": [
+          "student-READ"
+        ],
+        "required": true,
+        "owner": "SIM-TRAINING",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "student-PRACTICE",
+        "title": "Xác nhận thực hành theo hướng dẫn",
+        "verify_by": "approver",
+        "due_offset_calendar_days": 4,
+        "requires": [
+          "student-COURSE",
+          "student-ORIENT"
+        ],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "student-ACCOUNT",
+        "title": "Nhận tài khoản thực hành",
+        "verify_by": "system",
+        "due_offset_calendar_days": 2,
+        "requires": [
+          "student-READ"
+        ],
+        "required": true,
+        "owner": "SIM-IT",
+        "due_rule": "start_plus_offset"
+      },
+      {
+        "id": "student-REVIEW",
+        "title": "Đánh giá cuối đợt",
+        "verify_by": "approver",
+        "due_offset_calendar_days": null,
+        "requires": [
+          "student-ORIENT"
+        ],
+        "required": true,
+        "owner": "SIM-MENTOR",
+        "due_rule": "placement_end"
+      }
+    ]
+  }
+]

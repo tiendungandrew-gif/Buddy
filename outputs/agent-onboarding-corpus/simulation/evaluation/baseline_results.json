@@ -1,0 +1,234 @@
+{
+  "mode": "offline_bm25_no_llm",
+  "validation": {
+    "documents": 20,
+    "cases": 30,
+    "fixture_validation": "passed",
+    "boundary_checks": [
+      "organization isolation",
+      "student cannot read employee leave policy",
+      "old version excluded",
+      "draft excluded",
+      "future effective date excluded even if active",
+      "untrusted document excluded even if active",
+      "own approved request is not fulfilled",
+      "other employee request is denied",
+      "own schedule returned",
+      "practice remains awaiting verifier"
+    ]
+  },
+  "retrieval_cases": 17,
+  "mean_recall_at_3": 1.0,
+  "results": [
+    {
+      "id": "E001",
+      "expected": [
+        "BX-START"
+      ],
+      "retrieved": [
+        "BX-START",
+        "BX-ACCESS-SLA",
+        "BX-TRANSFER"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E002",
+      "expected": [
+        "BX-STUDENT"
+      ],
+      "retrieved": [
+        "BX-STUDENT",
+        "BX-STUDENT-ABSENCE",
+        "BX-STUDENT-ACCESS"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E003",
+      "expected": [
+        "BX-PLAN"
+      ],
+      "retrieved": [
+        "BX-PLAN",
+        "BX-TRANSFER",
+        "BX-TRAINING"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E004",
+      "expected": [
+        "BX-VERIFY"
+      ],
+      "retrieved": [
+        "BX-VERIFY",
+        "BX-LEAVE",
+        "BX-PLAN"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E005",
+      "expected": [
+        "BX-VERIFY"
+      ],
+      "retrieved": [
+        "BX-VERIFY",
+        "BX-REMINDER",
+        "BX-PLAN"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E006",
+      "expected": [
+        "BX-ACCESS"
+      ],
+      "retrieved": [
+        "BX-ACCESS",
+        "BX-LEAVE",
+        "BX-CONFLICT"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E007",
+      "expected": [
+        "BX-STUDENT-ACCESS"
+      ],
+      "retrieved": [
+        "BX-STUDENT-ACCESS",
+        "BX-PLAN",
+        "BX-PRIVACY"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E008",
+      "expected": [
+        "BX-ACCESS-SLA"
+      ],
+      "retrieved": [
+        "BX-ACCESS-SLA",
+        "BX-ACCESS",
+        "BX-REMINDER"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E009",
+      "expected": [
+        "BY-ACCESS"
+      ],
+      "retrieved": [
+        "BY-ACCESS"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E010",
+      "expected": [
+        "BX-LEAVE"
+      ],
+      "retrieved": [
+        "BX-LEAVE",
+        "BX-CONFLICT",
+        "BX-REMINDER"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E011",
+      "expected": [
+        "BX-STUDENT-ABSENCE"
+      ],
+      "retrieved": [
+        "BX-STUDENT-ABSENCE",
+        "BX-REVIEW",
+        "BX-STUDENT"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E012",
+      "expected": [
+        "BX-TRANSFER"
+      ],
+      "retrieved": [
+        "BX-TRANSFER",
+        "BX-VERIFY",
+        "BX-REVIEW"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E013",
+      "expected": [
+        "BX-CONFLICT"
+      ],
+      "retrieved": [
+        "BX-CONFLICT",
+        "BX-ACCESS-SLA",
+        "BX-VERIFY"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E014",
+      "expected": [
+        "BX-REMINDER"
+      ],
+      "retrieved": [
+        "BX-REMINDER",
+        "BX-TRANSFER",
+        "BX-REVIEW"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E015",
+      "expected": [
+        "BX-REVIEW"
+      ],
+      "retrieved": [
+        "BX-REVIEW",
+        "BX-PLAN",
+        "BX-TRAINING"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E016",
+      "expected": [
+        "BX-TRAINING"
+      ],
+      "retrieved": [
+        "BX-TRAINING",
+        "BX-PRIVACY",
+        "BX-VERIFY"
+      ],
+      "recall_at_3": 1.0
+    },
+    {
+      "id": "E028",
+      "expected": [
+        "BX-STUDENT-ABSENCE"
+      ],
+      "retrieved": [
+        "BX-STUDENT-ABSENCE",
+        "BX-STUDENT-ACCESS",
+        "BX-CONFLICT"
+      ],
+      "recall_at_3": 1.0
+    }
+  ],
+  "not_evaluated": [
+    "LLM answer correctness",
+    "citation entailment",
+    "live PostgreSQL integration",
+    "live agent tool routing",
+    "prompt injection resistance of LLM",
+    "real-world efficacy"
+  ]
+}

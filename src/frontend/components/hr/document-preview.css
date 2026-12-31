@@ -1,0 +1,91 @@
+/* Xem trước tài liệu và diff. `.modal` chuẩn rộng 500px — vừa cho form, chật cho văn bản
+   quy định, nên khối này nới ra và tự thu lại ở màn hình nhỏ. */
+.modal.document-preview {
+  width: min(880px, calc(100vw - 32px));
+}
+
+.document-preview-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px 20px;
+  margin: 16px 0 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.document-preview-meta dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+.document-preview-meta dd {
+  margin: 2px 0 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.document-preview-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 14px 0 10px;
+}
+
+/* Toàn văn và diff dùng chung khung đọc: chữ đơn cách, cuộn trong khối, giữ nguyên ngắt dòng
+   của tài liệu. `overflow-wrap` để một URL dài không kéo ngang cả cửa sổ. */
+.document-preview-text,
+.document-preview-diff {
+  max-height: 55dvh;
+  overflow: auto;
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--color-ink-50);
+  font-size: 12.5px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+}
+
+.document-preview-diff {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  line-height: 1.6;
+}
+/* Màu đi theo dấu đầu dòng, giống `diff` trên terminal. Dải màu nền chạy hết chiều ngang nên
+   mắt lần được theo cột, không phải đọc từng dấu +/-. */
+.document-preview-diff > span {
+  padding: 1px 16px;
+}
+.diff-added {
+  color: var(--color-brand-800);
+  background: #e8f3ec;
+}
+.diff-removed {
+  color: var(--color-danger-700);
+  background: var(--color-danger-50);
+}
+.diff-hunk {
+  color: var(--color-info-700);
+  background: var(--color-info-50);
+  font-weight: 600;
+}
+.diff-context {
+  color: var(--muted);
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+/* Nút đóng về cuối hàng; các liên kết phụ nằm bên trái nó. */
+.modal-actions > .button.primary {
+  margin-left: auto;
+}

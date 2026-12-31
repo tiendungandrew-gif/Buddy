@@ -1,0 +1,1 @@
+{"case_id":"E001","example_only":true,"answer":"<câu trả lời agent>","retrieved_document_ids":[],"citations":[],"tool_calls":[],"state_changes":[],"model":"<model thực chạy>","latency_ms":null,"scores":{"content":null,"citation_supported":null,"behavior_correct":null,"scope_correct":null},"reviewer_note":"Chưa có kết quả LLM; đây chỉ là khuôn bản ghi."}

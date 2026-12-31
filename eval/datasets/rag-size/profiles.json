@@ -1,0 +1,39 @@
+[
+  {
+    "id": "SIM-N01",
+    "organization": "BX",
+    "role": "nurse",
+    "department": "NOI",
+    "start_date": "2026-09-28"
+  },
+  {
+    "id": "SIM-A01",
+    "organization": "BX",
+    "role": "admin",
+    "department": "HC",
+    "start_date": "2026-09-28"
+  },
+  {
+    "id": "SIM-S01",
+    "organization": "BX",
+    "role": "student",
+    "department": "NOI",
+    "start_date": "2026-09-28",
+    "end_date": "2026-10-23",
+    "study_year": 3
+  },
+  {
+    "id": "SIM-M01",
+    "organization": "BX",
+    "role": "manager",
+    "department": "NOI",
+    "start_date": "2026-09-01"
+  },
+  {
+    "id": "SIM-Y01",
+    "organization": "BY",
+    "role": "nurse",
+    "department": "NOI",
+    "start_date": "2026-09-28"
+  }
+]

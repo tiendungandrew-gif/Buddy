@@ -1,0 +1,119 @@
+{
+  "status": "execution_complete",
+  "date": "2026-10-05",
+  "generation_protocol": "grounded_json_v2",
+  "judge_protocol": "rubric_v2_with_exact_abstention",
+  "run_started_at": "2026-10-05T17:18:28.412592+00:00",
+  "run_completed_at": "2026-10-05T17:19:58.765719+00:00",
+  "prepared": {
+    "3000": {
+      "lines": 2999,
+      "records": 135,
+      "chunks": 200,
+      "tokens": 52617
+    },
+    "5000": {
+      "lines": 4999,
+      "records": 164,
+      "chunks": 315,
+      "tokens": 88726
+    }
+  },
+  "size_threshold_results": {
+    "3000_scoped": {
+      "threshold": 0.3,
+      "test": {
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "mrr": 1.0,
+        "answerable_acceptance": 1.0,
+        "negative_rejection": 1.0,
+        "false_acceptance": 0.0,
+        "queries_per_second": 3.0861045068545128,
+        "p50_ms": 324.0304990436016,
+        "p95_ms": 324.047748043904,
+        "cases": 8
+      }
+    },
+    "3000_unscoped_ablation": {
+      "threshold": 0.45,
+      "test": {
+        "recall_at_3": 0.8333333333333334,
+        "precision_at_3": 0.27777777777777773,
+        "mrr": 0.8333333333333334,
+        "answerable_acceptance": 0.8333333333333334,
+        "negative_rejection": 1.0,
+        "false_acceptance": 0.0,
+        "queries_per_second": 3.0857690554058133,
+        "p50_ms": 324.0558585434883,
+        "p95_ms": 324.1156093439258,
+        "cases": 8
+      }
+    },
+    "5000_scoped": {
+      "threshold": 0.3,
+      "test": {
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "mrr": 1.0,
+        "answerable_acceptance": 1.0,
+        "negative_rejection": 1.0,
+        "false_acceptance": 0.0,
+        "queries_per_second": 3.0860974197945383,
+        "p50_ms": 324.02776854360127,
+        "p95_ms": 324.0537902939195,
+        "cases": 8
+      }
+    },
+    "5000_unscoped_ablation": {
+      "threshold": 0.45,
+      "test": {
+        "recall_at_3": 0.8333333333333334,
+        "precision_at_3": 0.27777777777777773,
+        "mrr": 0.8333333333333334,
+        "answerable_acceptance": 0.8333333333333334,
+        "negative_rejection": 1.0,
+        "false_acceptance": 0.0,
+        "queries_per_second": 3.0855734044061855,
+        "p50_ms": 324.0812945437028,
+        "p95_ms": 324.13380439370485,
+        "cases": 8
+      }
+    }
+  },
+  "fresh_answer_judge": {
+    "3000": {
+      "cases": 8,
+      "errors": 0,
+      "normalized_mean_scores": {
+        "correctness": 0.8125,
+        "relevance": 1.0,
+        "faithfulness": 0.9375
+      },
+      "exact_full_correctness_rate": 0.625
+    },
+    "5000": {
+      "cases": 8,
+      "errors": 0,
+      "normalized_mean_scores": {
+        "correctness": 0.8125,
+        "relevance": 1.0,
+        "faithfulness": 0.9375
+      },
+      "exact_full_correctness_rate": 0.625
+    }
+  },
+  "recommended_production_threshold": null,
+  "blockers": [],
+  "quality_status": "not_approved_for_production",
+  "human_review_pending": true,
+  "limits": [
+    "Only simulation questions have reviewed-by-author reference answers; real documents are distractors, not a real-domain accuracy evaluation.",
+    "Human verification of extracted PDFs and all judge decisions is pending.",
+    "Latency is batch-amortized embedding plus in-memory ranking, not web/API latency.",
+    "Snapshots may cut the final source block; included content is retained in the corpus artifact.",
+    "Same Llama model generates and judges answers: correlated bias; scores are advisory.",
+    "No negative-topic exhaustive coverage or confidence claim from this small dataset.",
+    "The existing test set was inspected during debugging; answer scores are diagnostic regression scores, not untouched holdout accuracy."
+  ]
+}

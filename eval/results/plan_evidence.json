@@ -1,0 +1,225 @@
+{
+  "embedding_model": "local:AITeamVN/Vietnamese_Embedding_v2",
+  "llm_model": "deepseek-v4-pro",
+  "coverage": [
+    {
+      "requirement": "read-rules",
+      "title": "Đọc nội quy",
+      "top3": [
+        "BX-VERIFY",
+        "BX-PLAN",
+        "BX-TRAINING"
+      ],
+      "supported": true
+    },
+    {
+      "requirement": "meet-mentor",
+      "title": "Gặp người hướng dẫn",
+      "top3": [
+        "BX-START",
+        "BX-TRAINING",
+        "BX-PLAN"
+      ],
+      "supported": true
+    },
+    {
+      "requirement": "safety-course",
+      "title": "Hoàn thành khóa đào tạo an toàn",
+      "top3": [
+        "BX-TRAINING",
+        "BX-VERIFY",
+        "BX-REVIEW"
+      ],
+      "supported": true
+    },
+    {
+      "requirement": "practice-account",
+      "title": "Nhận tài khoản thực hành",
+      "top3": [
+        "BX-PLAN",
+        "BX-ACCESS",
+        "BX-VERIFY"
+      ],
+      "supported": true
+    },
+    {
+      "requirement": "practice-signoff",
+      "title": "Xác nhận thực hành theo hướng dẫn",
+      "top3": [
+        "BX-VERIFY",
+        "BX-PLAN",
+        "BX-TRAINING"
+      ],
+      "supported": true
+    },
+    {
+      "requirement": "final-review",
+      "title": "Đánh giá cuối đợt",
+      "top3": [
+        "BX-REVIEW",
+        "BX-VERIFY",
+        "BX-PLAN"
+      ],
+      "supported": true
+    }
+  ],
+  "off": {
+    "label": "off",
+    "seconds": 140.3,
+    "people": [
+      {
+        "name": "Trần Thị Mai",
+        "position": "Điều dưỡng",
+        "contract": "probation",
+        "items": 13,
+        "cited_items": 0,
+        "flags": [],
+        "evidence_not_found": 0,
+        "cited_outside_whitelist": [],
+        "citations": []
+      },
+      {
+        "name": "Lê Văn Tập",
+        "position": "Điều dưỡng",
+        "contract": "intern",
+        "items": 6,
+        "cited_items": 0,
+        "flags": [
+          "not_personalized",
+          "no_cv"
+        ],
+        "evidence_not_found": 0,
+        "cited_outside_whitelist": [],
+        "citations": []
+      },
+      {
+        "name": "Đỗ Bác Sĩ",
+        "position": "Bác sĩ",
+        "contract": "probation",
+        "items": 4,
+        "cited_items": 0,
+        "flags": [
+          "fallback_requirement_set",
+          "not_personalized",
+          "no_cv"
+        ],
+        "evidence_not_found": 0,
+        "cited_outside_whitelist": [],
+        "citations": []
+      }
+    ]
+  },
+  "on": {
+    "label": "on",
+    "seconds": 130.9,
+    "people": [
+      {
+        "name": "Trần Thị Mai",
+        "position": "Điều dưỡng",
+        "contract": "probation",
+        "items": 11,
+        "cited_items": 11,
+        "flags": [],
+        "evidence_not_found": 0,
+        "cited_outside_whitelist": [],
+        "citations": [
+          {
+            "item": "Đọc nội quy",
+            "description": "Trong ngày đầu, đọc các nội quy được cung cấp cho khoa Nội; sau khi đọc xong, tự xác nhận đã đọc theo hướng dẫn, không cần chờ người khác xác nhận cho bước này.",
+            "document": "BX-VERIFY",
+            "synthetic": true
+          },
+          {
+            "item": "Gặp người hướng dẫn",
+            "description": "Gặp người hướng dẫn theo phân công của khoa, nghe giới thiệu nơi làm việc và trao đổi kế hoạch hội nhập cho điều dưỡng chuyển từ khoa Ngoại sang Nội.",
+            "document": "BX-START",
+            "synthetic": true
+          },
+          {
+            "item": "Giới thiệu khoa Nội",
+            "description": "Tham gia phần giới thiệu khoa Nội theo lộ trình điều dưỡng để nắm thông tin cơ bản về khoa.",
+            "document": "BX-PLAN",
+            "synthetic": true
+          },
+          {
+            "item": "Tiếp nhận ngày đầu tại bàn A",
+            "description": "Đến bàn tiếp nhận A lúc 08:00, gặp SIM-HR, mang mã tiếp nhận và danh sách hồ sơ đã được thông báo; không nộp giấy tờ định danh qua chat. Sau khi SIM-HR kiểm tra hồ sơ, chờ quản lý khoa xác nhận phân công.",
+            "document": "BX-START",
+            "synthetic": true
+          },
+          {
+            "item": "Hoàn thành khóa đào tạo an toàn",
+            "description": "Hoàn thành khóa học an toàn trực tuyến; các nội dung cần có: vệ sinh tay, phương tiện phòng hộ, báo cáo sự cố, bảo mật thông tin. Liên hệ người hướng dẫn nếu chưa tìm thấy khóa học.",
+            "document": "BX-TRAINING",
+            "synthetic": true
+          },
+          {
+            "item": "Nhận tài khoản thực hành",
+            "description": "Gửi yêu cầu tài khoản HIS-SANDBOX gồm mã nhân viên, vai trò điều dưỡng, khoa Nội, quyền cần dùng và lý do. Chờ quản lý khoa phê duyệt nhu cầu, sau đó SIM-IT tạo tài khoản; xác nhận khi đã nhận tài khoản.",
+            "document": "BX-ACCESS",
+            "synthetic": true
+          },
+          {
+            "item": "Thực hành thao tác trên HIS-SANDBOX",
+            "description": "Sau khi có tài khoản HIS-SANDBOX, thực hành các chức năng được cấp quyền trên dữ liệu mô phỏng của hệ thống; chỉ dùng dữ liệu mô phỏng, không truy cập thông tin người bệnh thật.",
+            "document": "BX-ACCESS",
+            "synthetic": true
+          },
+          {
+            "item": "Xác nhận thực hành theo hướng dẫn",
+            "description": "Thực hành theo hướng dẫn của người hướng dẫn; chỉ khi người hướng dẫn xác nhận đạt tiêu chí đã duyệt mới hoàn thành, không dùng điểm trắc nghiệm để tự công nhận năng lực thực hành.",
+            "document": "BX-VERIFY",
+            "synthetic": true
+          },
+          {
+            "item": "Trao đổi mốc 30 ngày",
+            "description": "Tham gia buổi trao đổi ở mốc 30 ngày với người hướng dẫn hoặc quản lý; ghi nhận khó khăn, việc chưa đạt, nhu cầu hỗ trợ và mục tiêu tiếp theo.",
+            "document": "BX-REVIEW",
+            "synthetic": true
+          },
+          {
+            "item": "Trao đổi mốc 60 ngày",
+            "description": "Tham gia buổi trao đổi ở mốc 60 ngày với người hướng dẫn hoặc quản lý; ghi nhận khó khăn, việc chưa đạt, nhu cầu hỗ trợ và mục tiêu tiếp theo.",
+            "document": "BX-REVIEW",
+            "synthetic": true
+          },
+          {
+            "item": "Đánh giá cuối đợt",
+            "description": "Tham gia buổi trao đổi ở mốc 90 ngày với quản lý hoặc người hướng dẫn; ghi nhận khó khăn, việc chưa đạt, nhu cầu hỗ trợ, mục tiêu tiếp theo, hạn và người chịu trách nhiệm.",
+            "document": "BX-REVIEW",
+            "synthetic": true
+          }
+        ]
+      },
+      {
+        "name": "Lê Văn Tập",
+        "position": "Điều dưỡng",
+        "contract": "intern",
+        "items": 6,
+        "cited_items": 0,
+        "flags": [
+          "not_personalized",
+          "no_cv"
+        ],
+        "evidence_not_found": 0,
+        "cited_outside_whitelist": [],
+        "citations": []
+      },
+      {
+        "name": "Đỗ Bác Sĩ",
+        "position": "Bác sĩ",
+        "contract": "probation",
+        "items": 4,
+        "cited_items": 0,
+        "flags": [
+          "fallback_requirement_set",
+          "not_personalized",
+          "no_cv"
+        ],
+        "evidence_not_found": 0,
+        "cited_outside_whitelist": [],
+        "citations": []
+      }
+    ]
+  }
+}

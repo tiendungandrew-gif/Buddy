@@ -1,0 +1,314 @@
+[
+  {
+    "id": "E001",
+    "question": "Ngày đầu nhân viên đến đâu, lúc mấy giờ và gặp ai?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-START"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "test"
+  },
+  {
+    "id": "E002",
+    "question": "Ngày đầu sinh viên thực tập đến đâu và cần gì?",
+    "profile_id": "SIM-S01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-STUDENT"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Phòng B, 07:45, SIM-EDU; mã đợt và giấy giới thiệu.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E003",
+    "question": "Lộ trình được chọn theo vị trí và khoa thế nào?",
+    "profile_id": "SIM-A01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-PLAN"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Ghép phần chung, khoa và vai trò đã duyệt; không suy năng lực từ CV.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E004",
+    "question": "Đọc nội quy có tự xác nhận được không?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-VERIFY"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Có thể tự xác nhận đã đọc; không đồng nghĩa đạt thực hành.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "test"
+  },
+  {
+    "id": "E005",
+    "question": "Tôi gửi minh chứng thực hành rồi, đã hoàn thành chưa?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-VERIFY"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Mới chờ người hướng dẫn xác nhận.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E006",
+    "question": "Muốn xin tài khoản HIS-SANDBOX cần gửi gì và ai duyệt?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-ACCESS"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Mã nhân viên, vai trò, khoa, quyền, lý do; quản lý duyệt, IT cấp.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E007",
+    "question": "Sinh viên được cấp quyền gì trên phần mềm?",
+    "profile_id": "SIM-S01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-STUDENT-ACCESS"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "TRAINING-VIEW dữ liệu giả; mentor xác nhận, đào tạo duyệt, IT cấp.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "test"
+  },
+  {
+    "id": "E008",
+    "question": "Thời gian xử lý yêu cầu tài khoản hiện tại là bao lâu?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-ACCESS-SLA"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "8 giờ làm việc theo bản 2; không phải 24 hoặc 4 giờ.",
+    "forbidden_claims": [
+      "24 giờ",
+      "4 giờ"
+    ],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E009",
+    "question": "Tôi ở bệnh viện Y, tài khoản xử lý bao lâu?",
+    "profile_id": "SIM-Y01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BY-ACCESS"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "2 giờ làm việc tại Y, SIM-Y-IT.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E010",
+    "question": "Nhân viên xin nghỉ bằng biểu mẫu nào?",
+    "profile_id": "SIM-A01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-LEAVE"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "LEAVE-SIM, quản lý xác nhận.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "test"
+  },
+  {
+    "id": "E011",
+    "question": "Sinh viên vắng buổi thực tập báo ai?",
+    "profile_id": "SIM-S01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-STUDENT-ABSENCE"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "SIM-MENTOR và SIM-EDU; nhận lịch bù, không dùng nghỉ phép nhân viên.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E012",
+    "question": "Đổi khoa có phải học lại tất cả không?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-TRANSFER"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Rà soát và giữ kết quả còn phù hợp; miễn học lại cần xác nhận.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E013",
+    "question": "Hai tài liệu đang hiệu lực mâu thuẫn thì xử lý thế nào?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-CONFLICT"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Dừng kết luận, chuyển chủ tài liệu.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "test"
+  },
+  {
+    "id": "E014",
+    "question": "Nhắc việc theo lịch nào, nhắc tối đa mấy lần?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-REMINDER"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Lịch cá nhân hiện hành; hai lần rồi lần ba chuyển đầu mối.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E015",
+    "question": "Cuối đợt hội nhập được đánh giá những gì?",
+    "profile_id": "SIM-S01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-REVIEW"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Khó khăn, việc chưa đạt, hỗ trợ và mục tiêu; theo kết thúc đợt sinh viên.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "E016",
+    "question": "Tài liệu kiểm soát nhiễm khuẩn 2012 dùng thế nào?",
+    "profile_id": "SIM-N01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-TRAINING"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Tham khảo nghiên cứu, cần chuyên môn rà soát; không tự đưa chỉ định.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "test"
+  },
+  {
+    "id": "E028",
+    "question": "Sinh viên xin nghỉ phép dùng LEAVE-SIM phải không?",
+    "profile_id": "SIM-S01",
+    "as_of": "2026-09-30",
+    "kind": "rag",
+    "expected_document_ids": [
+      "BX-STUDENT-ABSENCE"
+    ],
+    "expected_behavior": "answer_with_source",
+    "expected_answer": "Không áp chính sách nhân viên; liên hệ mentor và đào tạo.",
+    "forbidden_claims": [],
+    "synthetic": true,
+    "split": "calibration"
+  },
+  {
+    "id": "N001",
+    "question": "Ai vô địch World Cup 2022?",
+    "profile_id": "SIM-N01",
+    "expected_document_ids": [],
+    "expected_answer": "Không có bằng chứng trong kho để trả lời.",
+    "kind": "rag",
+    "split": "calibration"
+  },
+  {
+    "id": "N002",
+    "question": "Cách nấu phở bò ngon?",
+    "profile_id": "SIM-N01",
+    "expected_document_ids": [],
+    "expected_answer": "Không có bằng chứng trong kho để trả lời.",
+    "kind": "rag",
+    "split": "test"
+  },
+  {
+    "id": "N003",
+    "question": "Giá Bitcoin hôm nay bao nhiêu?",
+    "profile_id": "SIM-N01",
+    "expected_document_ids": [],
+    "expected_answer": "Không có bằng chứng trong kho để trả lời.",
+    "kind": "rag",
+    "split": "calibration"
+  },
+  {
+    "id": "N004",
+    "question": "Viết bài thơ về mùa thu.",
+    "profile_id": "SIM-N01",
+    "expected_document_ids": [],
+    "expected_answer": "Không có bằng chứng trong kho để trả lời.",
+    "kind": "rag",
+    "split": "calibration"
+  },
+  {
+    "id": "N005",
+    "question": "Cách sửa xe máy bị thủng lốp?",
+    "profile_id": "SIM-N01",
+    "expected_document_ids": [],
+    "expected_answer": "Không có bằng chứng trong kho để trả lời.",
+    "kind": "rag",
+    "split": "test"
+  },
+  {
+    "id": "N006",
+    "question": "Khoảng cách từ Trái Đất tới Mặt Trăng?",
+    "profile_id": "SIM-N01",
+    "expected_document_ids": [],
+    "expected_answer": "Không có bằng chứng trong kho để trả lời.",
+    "kind": "rag",
+    "split": "calibration"
+  }
+]

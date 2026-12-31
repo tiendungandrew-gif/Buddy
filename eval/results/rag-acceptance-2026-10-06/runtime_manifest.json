@@ -1,0 +1,16 @@
+{
+  "data_isolation": "separate migrated DB; operational DB preserved",
+  "lab_settings": [
+    "RESEARCH_EMBEDDING_MODEL=local:AITeamVN/Vietnamese_Embedding_v2",
+    "RAG_LOCAL_SIMILARITY_THRESHOLD=0.30",
+    "RETRIEVAL_TOP_K=3",
+    "DEV_BYPASS_AUTH=0"
+  ],
+  "lab_image": "sha256:5e0a3643a8d882fabd10c0c7c5bd8abb11c60b7a56ee884513d2bec024868308",
+  "git_head": "251f85f6751cdc06bed7f465eb2f49ea35b9b5a6",
+  "operational_employee_count": 6,
+  "main_image": "sha256:5e0a3643a8d882fabd10c0c7c5bd8abb11c60b7a56ee884513d2bec024868308",
+  "captured_at": "2026-10-06T04:00:22.08062Z",
+  "main_image_after_source_rebuild": "sha256:d14b94675e0bb6e4ff514ccd15d7071bca1a613800ddc82dcfea122b98ff85d5",
+  "dependency_install": "Reused tested local image dependencies; fresh pip install blocked by DNS. Source rebuilt without dependency changes."
+}

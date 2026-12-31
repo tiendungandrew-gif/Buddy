@@ -1,0 +1,15 @@
+........................................................................ [ 17%]
+........................................................................ [ 35%]
+...........s............................................................ [ 53%]
+........................................................................ [ 70%]
+........................................................................ [ 88%]
+...............................................                          [100%]
+=============================== warnings summary ===============================
+tests/test_credentials_postgres.py::test_manual_review_completes_then_profile_change_reopens
+  /usr/local/lib/python3.11/site-packages/pytest_asyncio/plugin.py:916: PytestDeprecationWarning: Overriding the "event_loop_policy" fixture is deprecated and will be removed in a future version of pytest-asyncio. Use the "pytest_asyncio_loop_factories" hook to customize event loop creation.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_credentials_postgres.py:300: Opt-in CPU OCR test requires local OCR environment and generated fixture
+406 passed, 1 skipped, 1 warning in 49.59s

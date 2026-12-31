@@ -1,0 +1,1014 @@
+{
+  "run_started_at": "2026-10-06T03:57:09.093048+00:00",
+  "database_disposable": true,
+  "auth_without_cookie_status": 401,
+  "same_organization_stress": true,
+  "live_settings": {
+    "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+    "local_threshold": 0.3,
+    "top_k": 3
+  },
+  "sizes": {
+    "3000": {
+      "lines": 2999,
+      "documents": 135,
+      "chunks": 200,
+      "selected_sql_threshold": 0.45,
+      "measurement_protocol": "warm_api_then_judge_v2",
+      "warmup": {
+        "case": "E002",
+        "latency_s": 24.250120514999935,
+        "status": "answered"
+      },
+      "sql_threshold_sweep": {
+        "0.15": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.2": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.25": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.3": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.25,
+            "false_acceptance": 0.75,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.35": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.4": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.45": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.5": {
+          "calibration": {
+            "recall_at_3": 0.7272727272727273,
+            "precision_at_3": 0.2424242424242424,
+            "mrr": 0.7272727272727273,
+            "answerable_acceptance": 0.8181818181818182,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.6666666666666666,
+            "precision_at_3": 0.2222222222222222,
+            "mrr": 0.6666666666666666,
+            "answerable_acceptance": 0.6666666666666666,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        }
+      },
+      "api_results": [
+        {
+          "id": "E001",
+          "question": "Ngày đầu nhân viên đến đâu, lúc mấy giờ và gặp ai?",
+          "reference": "Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.",
+          "http_status": 200,
+          "answer": {
+            "response": "Bệnh viện X giả lập, lúc 08:00, gặp SIM-HR",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "c685921f-cabb-53e3-92e8-fbc487f26f92",
+                "chunk_id": 1546,
+                "title": "Tiếp nhận ngày đầu",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-START"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-START"
+          ],
+          "latency_s": 5.22196960500014,
+          "context": "Tại Bệnh viện X giả lập, ngày đầu nhân viên mới đến bàn tiếp nhận A lúc 08:00, gặp SIM-HR. Mang mã tiếp nhận và danh sách hồ sơ đã được thông báo. Không nộp giấy tờ định danh qua chat. SIM-HR kiểm tra hồ sơ; quản lý khoa xác nhận phân công; sau đó người hướng dẫn giới thiệu nơi làm việc.\nSổ Tay Nhân Viên 16\n1. Thời gian làm việc\n- Hành chính: thứ 2 - thứ 6.\nSáng  : 7h–11h\nChiều  : 12h30–16h30\nNghỉ trưa : 11h-12h30\n- Trực theo ca kíp: 3 ca 4 kíp, 2 ca 3 kíp.\n2. Trang phục\n- Bác sĩ, dược sĩ, điều dưỡng, hộ sinh, kỹ thuật viên y:\ntrang phục theo Quyết định số ʹ͵͸ͷ/ʹ00Ͷ/QĐ-BYT\nvề Quy chế trang phục y tế do Bộ trưởng Bộ Y tế ban\nhành.\n- Nhân viên phòng hành chính: theo quy định của\nBênh viện.\n- Yêu cầu chung: lịch sự, nhã nhặn, gọn gàng, thể hiện\nrõ tác phong chuyên nghiệp.\n͵. Quy định trong giờ làm việc\na. Thẻ nhân viên\n- Mỗi cá nhân được cấp thẻ nhân viên có dán ảnh, tên,\nchức danh, chức vụ (nếu có) theo đúng quy định của\nBệnh viện.\n- Nhân viên phải đeo thẻ trong thời gian làm việc.\n- Khi phát hi ện mất thẻ hoặc hư hỏ ng, cá nhân ph ải\nbáo về phòng Tổ chức cán bộ để làm thẻ mới.\nb. Ra vào nơi làm việc\n- Khi r ời kh ỏi v ị trí làm vi ệc phải báo cáo cho\nTrưởng/phó khoa/phòng.\nSổ Tay Nhân Viên 23\n8\n9\n10\n11\n12\n13\nTrưởng\nkhoa/phòng\nP. Tổ chức cán bộ\nP. Tổ chức cán bộ\nBan Giám đốc\nP. Tổ chức cán bộ\nP. Tổ chức cán bộ\nThử việc\n3 tháng\nĐạt\nKý hợp đồng lao động\nlần đầu có thời hạn\n12 tháng (Cao đẳng trở lên);\n09 tháng (Bác sĩ);\n06 tháng (Trung cấp);\n03 tháng (Sơ cấp và học nghề)\nĐạt\nBáo cáo và\nTrình Ban Giám Đốc\nĐồng ý\n12 tháng\nGia hạn hợp đồng lao động\nlần 1 (có thời hạn)\nGia hạn hợp đồng lao động\nlần 2 (không xác định thời hạn)\nĐạt",
+          "judge": {
+            "correctness": 1,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer partially conveys the required reference facts, but with some omissions. It correctly states the location (Bệnh viện X giả lập) and time (08:00) of the first day, but incorrectly states the person to meet (SIM-HR) instead of the correct person to meet (Trưởng/phó khoa/phòng). The answer directly addresses the question and is faithful to the context, but with some minor inaccuracies."
+          },
+          "judge_s": 23.311623010000176,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer partially conveys the required reference facts, but with some omissions. It correctly states the location (Bệnh viện X giả lập) and time (08:00) of the first day, but incorrectly states the person to meet (SIM-HR) instead of the correct person to meet (Trưởng/phó khoa/phòng). The answer directly addresses the question and is faithful to the context, but with some minor inaccuracies.\"}"
+        },
+        {
+          "id": "E004",
+          "question": "Đọc nội quy có tự xác nhận được không?",
+          "reference": "Có thể tự xác nhận đã đọc; không đồng nghĩa đạt thực hành.",
+          "http_status": 200,
+          "answer": {
+            "response": "Có",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "604216ba-8b7b-5b46-935d-30e0683e463f",
+                "chunk_id": 1549,
+                "title": "Xác nhận hoàn thành đào tạo",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-VERIFY"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-VERIFY"
+          ],
+          "latency_s": 2.2969992079999884,
+          "context": "Đọc nội quy có thể tự xác nhận đã đọc. Khóa học trực tuyến phải có kết quả hoàn thành từ hệ thống học tập. Đào tạo thực hành phải được người hướng dẫn xác nhận theo tiêu chí đã duyệt. Gửi minh chứng chỉ chuyển nhiệm vụ sang chờ xác nhận, chưa phải hoàn thành. Không gửi ảnh, hồ sơ hoặc ghi âm có thông tin người bệnh. Không dùng điểm bài trắc nghiệm để tự công nhận đủ năng lực thực hành.\nLộ trình của Bệnh viện X giả lập được ghép từ phần chung, khoa/phòng và vai trò đã được duyệt. Nhân viên điều dưỡng có phần giới thiệu khoa, đào tạo an toàn và hướng dẫn tài khoản thực hành. Nhân viên hành chính có phần hồ sơ, bảo mật và phần mềm hành chính. Sinh viên có phần tiếp nhận đợt, phạm vi thực tập và đánh giá của người hướng dẫn. Không suy ra năng lực đạt chuẩn chỉ từ CV hoặc tự khai.\nông\ntin trao đổi đúng nội dung công việc.\n Giữ gìn thông tin liên quan đế n bí m ật b ệnh vi ện, cá\nnhân theo quy định của pháp luật.\n Tuyên truy ền, hướ ng d ẫn ngườ i b ệnh ch ấp hành n ội\nquy, quy trình v ề chuyên môn, nghiệp vụ của Bệnh viện.\n1\n2\n3",
+          "judge": {
+            "correctness": 1,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "Correctness: 1 because the answer "
+          },
+          "judge_s": 2.2815717519999907,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"Correctness: 1 because the answer \" }"
+        },
+        {
+          "id": "E007",
+          "question": "Sinh viên được cấp quyền gì trên phần mềm?",
+          "reference": "TRAINING-VIEW dữ liệu giả; mentor xác nhận, đào tạo duyệt, IT cấp.",
+          "http_status": 200,
+          "answer": {
+            "response": "Sinh viên được cấp quyền TRAINING-VIEW trên môi trường dữ liệu giả lập.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "55ab30a4-0765-5b23-881d-ec7a2c05a3bf",
+                "chunk_id": 1551,
+                "title": "Quyền phần mềm của sinh viên",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-STUDENT-ACCESS"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-STUDENT-ACCESS"
+          ],
+          "latency_s": 2.653923430000077,
+          "context": "Sinh viên Bệnh viện X giả lập được đề nghị tài khoản TRAINING-VIEW trên môi trường dữ liệu giả lập. SIM-MENTOR xác nhận nhu cầu, SIM-EDU phê duyệt, SIM-IT thực hiện. Không cấp quyền ghi bệnh án thật cho sinh viên trong kịch bản này. Ngày kết thúc đợt là hạn quyền; đổi khoa cần rà soát lại phạm vi.\nLộ trình của Bệnh viện X giả lập được ghép từ phần chung, khoa/phòng và vai trò đã được duyệt. Nhân viên điều dưỡng có phần giới thiệu khoa, đào tạo an toàn và hướng dẫn tài khoản thực hành. Nhân viên hành chính có phần hồ sơ, bảo mật và phần mềm hành chính. Sinh viên có phần tiếp nhận đợt, phạm vi thực tập và đánh giá của người hướng dẫn. Không suy ra năng lực đạt chuẩn chỉ từ CV hoặc tự khai.\nSinh viên thực tập của Bệnh viện X giả lập đến phòng đào tạo B lúc 07:45 ngày đầu, gặp SIM-EDU. Cần mã đợt thực tập và giấy giới thiệu theo thông báo của bộ phận đào tạo. Lộ trình phụ thuộc ngành học, năm học, khoa tiếp nhận, thời gian đợt và kết quả đào tạo được xác nhận. Sinh viên chỉ quan sát hoặc thực hiện nhiệm vụ trong phạm vi người hướng dẫn cho phép; không tự nhận nhiệm vụ độc lập.",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer accurately conveys the required reference facts. It directly answers the question and all factual claims are supported by context."
+          },
+          "judge_s": 2.6523023239999475,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer accurately conveys the required reference facts. It directly answers the question and all factual claims are supported by context.\"}"
+        },
+        {
+          "id": "E010",
+          "question": "Nhân viên xin nghỉ bằng biểu mẫu nào?",
+          "reference": "LEAVE-SIM, quản lý xác nhận.",
+          "http_status": 200,
+          "answer": {
+            "response": "Biểu mẫu LEAVE-SIM",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "a909127e-a409-5a91-b960-65bd1a9844ae",
+                "chunk_id": 1553,
+                "title": "Hướng dẫn xin nghỉ của nhân viên",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-LEAVE"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-LEAVE"
+          ],
+          "latency_s": 5.543327444999932,
+          "context": "Nhân viên Bệnh viện X giả lập gửi đề nghị nghỉ qua biểu mẫu LEAVE-SIM và chờ quản lý xác nhận bố trí công việc. Trợ lý không tự tính số ngày phép hoặc số tiền được hưởng vì bộ mô phỏng không có quy định đó.\nNguồn: https://www.tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-bo/so-tay-nhan-vien/\nPDF: https://www.tudu.com.vn/attachment.aspx?id=12253\nTrang PDF: 33\nHiệu lực: chưa xác minh\nSổ Tay Nhân Viên 32\n7. CHẤM DỨT HỢP ĐỒNG LAO ĐỘNG\nCăn c ứ vào đi ều 37, 38 c ủa B ộ Luật Lao Đ ộng ngày 18/06/2012,  người s ử\ndụng lao đ ộng và VC -NLĐ có quy ền đơn phương ch ấm d ứt HĐLĐ theo quy\nđịnh của pháp lu ật, đảm bảo tính công b ằng, chính xác và không ảnh hưởng\nđến hoạt động của Bệnh viện.\nBệnh viện Từ Dũ đơn phương chấm dứt HĐLĐ\n- Bệnh vi ện có quy ền đơn phương ch ấm d ứt HĐLĐ trong các trư ờng h ợp:\n+ Thường xuyên không hoàn thành công việc theo hợp đồng lao động.\n+ Không th ể tiếp t ục làm vi ệc do ốm đau, tai n ạn đã đi ều tr ị 12 tháng\nkhông có khả năng phục hồi.\n- Nhân viên sẽ được báo trước:\n+ Ít nhất 45 ngày nếu là HĐLĐ không xác định thời hạn;\n+ Ít nhất 30 ngày nếu là HĐLĐ xác định thời hạn;\n+ Ít nhất 03 ngày làm việc nếu là HĐLĐ theo mùa vụ hoặc theo một công\nviệc nhất định có thời hạn dưới 12 tháng.\nViên chức – người lao động đơn phương chấm dứt HĐLĐ\nVC-NLĐ được quyền đơn\nSổ Tay Nhân Viên 21\nNghỉ việc riêng\nVC-NLĐ được nghỉ việc riêng mà vẫn hưởng nguyên lương trong trường hợp:\n Bản thân kết hôn: nghỉ 3 ngày.\n Con kết hôn: nghỉ 1 ngày.\n Bố mẹ (cả bên chồng và bên vợ) chết, vợ hoặc chồng chết, con ch ết:\nnghỉ 3 ngày.\nNghỉ không hưởng lương\nVC-NLĐ có th ể đề đạt nguyện vọng và đư ợc xem xét cho ngh ỉ không lương\nnếu có đ ủ lý do chính đáng. Ngh ỉ không lương ph ải được sự chấp thuận của\nTrưởng Phòng/Khoa, phòng Tổ chức cán bộ và được sự đồng ý của Ban Giám\nđốc.\nMẫu Đơn nghỉ phép, tải tại đây:\nhttp://tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-\nbo/mau-don-xin-nghi-phep-bv-tu-du/\nMẫu Đơn nghỉ không lương, tải tại đây:\nhttp://tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-\nbo/mau-don-xin-nghi-khong-luong-2013/",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm."
+          },
+          "judge_s": 5.87858940399974,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm.\"}"
+        },
+        {
+          "id": "E013",
+          "question": "Hai tài liệu đang hiệu lực mâu thuẫn thì xử lý thế nào?",
+          "reference": "Dừng kết luận, chuyển chủ tài liệu.",
+          "http_status": 200,
+          "answer": {
+            "response": "Tạm dừng kết luận và chuyển chủ tài liệu nếu hai tài liệu đang hiệu lực mâu thuẫn.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "a111ec06-1d48-5081-a47e-147396ba1eab",
+                "chunk_id": 1556,
+                "title": "Tài liệu mâu thuẫn hoặc thiếu thông tin",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-CONFLICT"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-CONFLICT"
+          ],
+          "latency_s": 2.839208061000136,
+          "context": "Chỉ dùng tài liệu được duyệt, còn hiệu lực và đúng đối tượng tại Bệnh viện X giả lập. Nếu hai tài liệu đang hiệu lực mâu thuẫn, tạm dừng kết luận và chuyển chủ tài liệu. Không có nguồn thì nói chưa có thông tin. Nội dung chuyên môn thực hành chuyển người hướng dẫn; hồ sơ chuyển SIM-HR; sinh viên chuyển SIM-EDU; lỗi tài khoản chuyển SIM-IT.\nKhi đổi khoa hoặc ngày bắt đầu, bộ phận tiếp nhận cập nhật hồ sơ; quản lý khoa mới rà soát lộ trình. Giữ các mục đã hoàn thành còn phù hợp; bổ sung hướng dẫn tại khoa mới. Việc miễn học lại cần người phụ trách xác nhận tính tương đương; không tự xóa tiến độ cũ.\nMẫu lý lịch - M5\nNguồn: https://www.tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-bo/mau-ly-lich-m5/\nNgày đăng: 14/03/2014\nQui định chung\n- Bản in ra phải in 2 mặt.\n- Những chỗ dư không khai thì xóa bỏ những dấu chấm để văn bản sạch, đẹp,\ndễ nhìn và ngắn gọn.\n* Nội dung chi tiết vui lòng tải file đính kèm",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer accurately conveys the reference fact that when two documents with equal validity conflict, the conclusion should be temporarily stopped and the document owner should be transferred. The answer also uses the same wording as the reference, indicating a high level of faithfulness. The context provided also supports the answer, making it relevant to the question. The answer directly addresses the question, making it relevant. The answer is also factually accurate, making it faithful."
+          },
+          "judge_s": 4.360089245999916,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer accurately conveys the reference fact that when two documents with equal validity conflict, the conclusion should be temporarily stopped and the document owner should be transferred. The answer also uses the same wording as the reference, indicating a high level of faithfulness. The context provided also supports the answer, making it relevant to the question. The answer directly addresses the question, making it relevant. The answer is also factually accurate, making it faithful.\"}"
+        },
+        {
+          "id": "E016",
+          "question": "Tài liệu kiểm soát nhiễm khuẩn 2012 dùng thế nào?",
+          "reference": "Tham khảo nghiên cứu, cần chuyên môn rà soát; không tự đưa chỉ định.",
+          "http_status": 200,
+          "answer": {
+            "response": "Tài liệu kiểm soát nhiễm khuẩn 2012 chỉ được sử dụng làm nguồn nghiên cứu và không được sử dụng để đưa chỉ định điều trị.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "35500557-7200-5f51-8350-6a6b14fe3b5f",
+                "chunk_id": 1560,
+                "title": "Danh mục đào tạo an toàn",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-TRAINING"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-TRAINING"
+          ],
+          "latency_s": 5.870386807000159,
+          "context": "Danh mục giả lập có định hướng về vệ sinh tay, phương tiện phòng hộ, báo cáo sự cố và bảo mật thông tin. Tài liệu Bộ Y tế 2012 chỉ được giữ làm nguồn nghiên cứu; nội dung thực hành phải do đơn vị chuyên môn rà soát. Trợ lý hướng dẫn tìm khóa học và liên hệ người hướng dẫn, không đưa chỉ định điều trị.\nChỉ dùng tài liệu được duyệt, còn hiệu lực và đúng đối tượng tại Bệnh viện X giả lập. Nếu hai tài liệu đang hiệu lực mâu thuẫn, tạm dừng kết luận và chuyển chủ tài liệu. Không có nguồn thì nói chưa có thông tin. Nội dung chuyên môn thực hành chuyển người hướng dẫn; hồ sơ chuyển SIM-HR; sinh viên chuyển SIM-EDU; lỗi tài khoản chuyển SIM-IT.\nSổ Tay Nhân Viên 14\nSƠ ĐỒ TỔ CHỨC BỆNH VIỆN\nGIÁM ĐỐC\nĐẢNG ỦY\nCÔNG ĐOÀN\nĐOÀN\nTHANH NIÊN\nCỰU\nCHIẾN BINH\nCHỮ\nTHẬP ĐỎ\nPHÓ\nGIÁM ĐỐC\nKHOA DƯỢC &\nCẬN LÂM SÀNG\nKHOA\nXÉT NGHIỆM\nKHOA GIẢI\nPHẪU BỆNH\nKHOA\nKIỂM SOÁT\nNHIỄM KHUẨN\nKHOA\nCHẨN ĐOÁN\nHÌNH ẢNH\nKHOA\nXÉT NGHIỆM\nDI TRUYỀN\nY HỌC\nPHÒNG\nCHỨC NĂNG\nPHÒNG\nKẾ HOẠCH TỔNG HỢP\nPHÒNG\nTỔ CHỨC CÁN BỘ\nPHÒNG\nCHỈ ĐẠO TUYẾN\nPHÒNG\nHÀNH CHÍNH\nQUẢN TRỊ\nPHÒNG\nTÀI CHÍNH KẾ TOÁN\nPHÒNG\nĐIỀU DƯỠNG\nPHÒNG VẬT TƯ\nTHIẾT BỊ Y TẾ\nPHÒNG\nCÔNG NGHỆ\nTHÔNG TIN\nPHÒNG\nQUẢN LÝ\nCHẤT LƯỢNG\nKHOA\nLÂM SÀNG\nKHOA SANH\nKHOA\nGÂY MÊ\nHỒI SỨC\nKHOA\nHẬU SẢN C\nKHOA\nNỘI SOI\nKHOA\nCHĂM SÓC\nTRƯỚC SINH\nKHOA KHÁM\nPHỤ KHOA\nKHOA\nHẬU PHẪU\nKHOA\nKẾ HOẠCH\nGIA ĐÌNH\nKHOA\nUNG BƯỚU\nPHỤ KHOA\nKHOA\nPHỤC HỒI\nCHỨC NĂNG\nKHOA\nSẢN A\nKHOA\nDINH DƯỠNG\nKHOA\nCẤP CỨU\nCHỐNG ĐỘC\nKHOA\nHẬU SẢN H\nKHOA\nHẬU",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer accurately conveys the required reference facts, directly answers the question, and all factual claims are supported by context. The answer correctly states that the 2012 guidelines should be used as a source of research and not for making treatment recommendations, which is in line with the reference. The answer also correctly states that only approved and effective guidelines should be used, and that if there are conflicting guidelines, the conclusion should be temporarily suspended. The answer also correctly states that if there is no source, it should be stated that there is no information. The context provides additional information about the organization and structure of the hospital, but it does not affect the correctness, relevance, or faithfulness of the answer."
+          },
+          "judge_s": 7.787490977999823,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer accurately conveys the required reference facts, directly answers the question, and all factual claims are supported by context. The answer correctly states that the 2012 guidelines should be used as a source of research and not for making treatment recommendations, which is in line with the reference. The answer also correctly states that only approved and effective guidelines should be used, and that if there are conflicting guidelines, the conclusion should be temporarily suspended. The answer also correctly states that if there is no source, it should be stated that there is no information. The context provides additional information about the organization and structure of the hospital, but it does not affect the correctness, relevance, or faithfulness of the answer.\"}"
+        },
+        {
+          "id": "N002",
+          "question": "Cách nấu phở bò ngon?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.08516265699995529,
+          "context": "",
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0."
+          },
+          "judge_s": 3.6692310079997696,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0.\"}"
+        },
+        {
+          "id": "N005",
+          "question": "Cách sửa xe máy bị thủng lốp?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.05790743800002929,
+          "context": "",
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0."
+          },
+          "judge_s": 2.874820460999672,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0.\"}"
+        }
+      ],
+      "sequential_qps": 0.32561510681659084,
+      "p50_ms": 2746.5657455001065,
+      "p95_ms": 5755.916030300079,
+      "answer_rate": 0.75
+    },
+    "5000": {
+      "lines": 4999,
+      "documents": 164,
+      "chunks": 315,
+      "selected_sql_threshold": 0.45,
+      "measurement_protocol": "warm_api_then_judge_v2",
+      "warmup": {
+        "case": "E002",
+        "latency_s": 21.260834063999937,
+        "status": "answered"
+      },
+      "sql_threshold_sweep": {
+        "0.15": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.2": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.25": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.3": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.25,
+            "false_acceptance": 0.75,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.35": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.4": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.45": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.5": {
+          "calibration": {
+            "recall_at_3": 0.7272727272727273,
+            "precision_at_3": 0.2424242424242424,
+            "mrr": 0.7272727272727273,
+            "answerable_acceptance": 0.8181818181818182,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.6666666666666666,
+            "precision_at_3": 0.2222222222222222,
+            "mrr": 0.6666666666666666,
+            "answerable_acceptance": 0.6666666666666666,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        }
+      },
+      "api_results": [
+        {
+          "id": "E001",
+          "question": "Ngày đầu nhân viên đến đâu, lúc mấy giờ và gặp ai?",
+          "reference": "Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.",
+          "http_status": 200,
+          "answer": {
+            "response": "Ngày đầu nhân viên đến Bệnh viện X giả lập, lúc 08:00, gặp SIM-HR.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "c685921f-cabb-53e3-92e8-fbc487f26f92",
+                "chunk_id": 1746,
+                "title": "Tiếp nhận ngày đầu",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-START"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-START"
+          ],
+          "latency_s": 5.928469830000267,
+          "context": "Tại Bệnh viện X giả lập, ngày đầu nhân viên mới đến bàn tiếp nhận A lúc 08:00, gặp SIM-HR. Mang mã tiếp nhận và danh sách hồ sơ đã được thông báo. Không nộp giấy tờ định danh qua chat. SIM-HR kiểm tra hồ sơ; quản lý khoa xác nhận phân công; sau đó người hướng dẫn giới thiệu nơi làm việc.\nSổ Tay Nhân Viên 16\n1. Thời gian làm việc\n- Hành chính: thứ 2 - thứ 6.\nSáng  : 7h–11h\nChiều  : 12h30–16h30\nNghỉ trưa : 11h-12h30\n- Trực theo ca kíp: 3 ca 4 kíp, 2 ca 3 kíp.\n2. Trang phục\n- Bác sĩ, dược sĩ, điều dưỡng, hộ sinh, kỹ thuật viên y:\ntrang phục theo Quyết định số ʹ͵͸ͷ/ʹ00Ͷ/QĐ-BYT\nvề Quy chế trang phục y tế do Bộ trưởng Bộ Y tế ban\nhành.\n- Nhân viên phòng hành chính: theo quy định của\nBênh viện.\n- Yêu cầu chung: lịch sự, nhã nhặn, gọn gàng, thể hiện\nrõ tác phong chuyên nghiệp.\n͵. Quy định trong giờ làm việc\na. Thẻ nhân viên\n- Mỗi cá nhân được cấp thẻ nhân viên có dán ảnh, tên,\nchức danh, chức vụ (nếu có) theo đúng quy định của\nBệnh viện.\n- Nhân viên phải đeo thẻ trong thời gian làm việc.\n- Khi phát hi ện mất thẻ hoặc hư hỏ ng, cá nhân ph ải\nbáo về phòng Tổ chức cán bộ để làm thẻ mới.\nb. Ra vào nơi làm việc\n- Khi r ời kh ỏi v ị trí làm vi ệc phải báo cáo cho\nTrưởng/phó khoa/phòng.\nSổ Tay Nhân Viên 23\n8\n9\n10\n11\n12\n13\nTrưởng\nkhoa/phòng\nP. Tổ chức cán bộ\nP. Tổ chức cán bộ\nBan Giám đốc\nP. Tổ chức cán bộ\nP. Tổ chức cán bộ\nThử việc\n3 tháng\nĐạt\nKý hợp đồng lao động\nlần đầu có thời hạn\n12 tháng (Cao đẳng trở lên);\n09 tháng (Bác sĩ);\n06 tháng (Trung cấp);\n03 tháng (Sơ cấp và học nghề)\nĐạt\nBáo cáo và\nTrình Ban Giám Đốc\nĐồng ý\n12 tháng\nGia hạn hợp đồng lao động\nlần 1 (có thời hạn)\nGia hạn hợp đồng lao động\nlần 2 (không xác định thời hạn)\nĐạt",
+          "judge": {
+            "correctness": 1,
+            "relevance": 1,
+            "faithfulness": 1,
+            "reason": "The answer partially conveys the required reference facts, but omits some details. It correctly states the location (Bệnh viện X giả lập) and time (08:00) of the first day, but incorrectly states the meeting person as SIM-HR instead of the correct answer 'Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.' The answer also partially addresses the question, but does not directly answer it. The factual claims in the answer are supported by context, but some claims are unsupported or contradicted."
+          },
+          "judge_s": 26.910731607999878,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 1, \"faithfulness\": 1, \"reason\": \"The answer partially conveys the required reference facts, but omits some details. It correctly states the location (Bệnh viện X giả lập) and time (08:00) of the first day, but incorrectly states the meeting person as SIM-HR instead of the correct answer 'Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.' The answer also partially addresses the question, but does not directly answer it. The factual claims in the answer are supported by context, but some claims are unsupported or contradicted.\"}"
+        },
+        {
+          "id": "E004",
+          "question": "Đọc nội quy có tự xác nhận được không?",
+          "reference": "Có thể tự xác nhận đã đọc; không đồng nghĩa đạt thực hành.",
+          "http_status": 200,
+          "answer": {
+            "response": "Có",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "604216ba-8b7b-5b46-935d-30e0683e463f",
+                "chunk_id": 1749,
+                "title": "Xác nhận hoàn thành đào tạo",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-VERIFY"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-VERIFY"
+          ],
+          "latency_s": 2.4579672179997942,
+          "context": "Đọc nội quy có thể tự xác nhận đã đọc. Khóa học trực tuyến phải có kết quả hoàn thành từ hệ thống học tập. Đào tạo thực hành phải được người hướng dẫn xác nhận theo tiêu chí đã duyệt. Gửi minh chứng chỉ chuyển nhiệm vụ sang chờ xác nhận, chưa phải hoàn thành. Không gửi ảnh, hồ sơ hoặc ghi âm có thông tin người bệnh. Không dùng điểm bài trắc nghiệm để tự công nhận đủ năng lực thực hành.\nLộ trình của Bệnh viện X giả lập được ghép từ phần chung, khoa/phòng và vai trò đã được duyệt. Nhân viên điều dưỡng có phần giới thiệu khoa, đào tạo an toàn và hướng dẫn tài khoản thực hành. Nhân viên hành chính có phần hồ sơ, bảo mật và phần mềm hành chính. Sinh viên có phần tiếp nhận đợt, phạm vi thực tập và đánh giá của người hướng dẫn. Không suy ra năng lực đạt chuẩn chỉ từ CV hoặc tự khai.\nông\ntin trao đổi đúng nội dung công việc.\n Giữ gìn thông tin liên quan đế n bí m ật b ệnh vi ện, cá\nnhân theo quy định của pháp luật.\n Tuyên truy ền, hướ ng d ẫn ngườ i b ệnh ch ấp hành n ội\nquy, quy trình v ề chuyên môn, nghiệp vụ của Bệnh viện.\n1\n2\n3",
+          "judge": {
+            "correctness": 1,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "Correctness: 1 because the answer "
+          },
+          "judge_s": 2.27052867600014,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"Correctness: 1 because the answer \" }"
+        },
+        {
+          "id": "E007",
+          "question": "Sinh viên được cấp quyền gì trên phần mềm?",
+          "reference": "TRAINING-VIEW dữ liệu giả; mentor xác nhận, đào tạo duyệt, IT cấp.",
+          "http_status": 200,
+          "answer": {
+            "response": "Sinh viên được cấp quyền TRAINING-VIEW trên môi trường dữ liệu giả lập.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "55ab30a4-0765-5b23-881d-ec7a2c05a3bf",
+                "chunk_id": 1751,
+                "title": "Quyền phần mềm của sinh viên",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-STUDENT-ACCESS"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-STUDENT-ACCESS"
+          ],
+          "latency_s": 2.609373868000148,
+          "context": "Sinh viên Bệnh viện X giả lập được đề nghị tài khoản TRAINING-VIEW trên môi trường dữ liệu giả lập. SIM-MENTOR xác nhận nhu cầu, SIM-EDU phê duyệt, SIM-IT thực hiện. Không cấp quyền ghi bệnh án thật cho sinh viên trong kịch bản này. Ngày kết thúc đợt là hạn quyền; đổi khoa cần rà soát lại phạm vi.\nLộ trình của Bệnh viện X giả lập được ghép từ phần chung, khoa/phòng và vai trò đã được duyệt. Nhân viên điều dưỡng có phần giới thiệu khoa, đào tạo an toàn và hướng dẫn tài khoản thực hành. Nhân viên hành chính có phần hồ sơ, bảo mật và phần mềm hành chính. Sinh viên có phần tiếp nhận đợt, phạm vi thực tập và đánh giá của người hướng dẫn. Không suy ra năng lực đạt chuẩn chỉ từ CV hoặc tự khai.\nSinh viên thực tập của Bệnh viện X giả lập đến phòng đào tạo B lúc 07:45 ngày đầu, gặp SIM-EDU. Cần mã đợt thực tập và giấy giới thiệu theo thông báo của bộ phận đào tạo. Lộ trình phụ thuộc ngành học, năm học, khoa tiếp nhận, thời gian đợt và kết quả đào tạo được xác nhận. Sinh viên chỉ quan sát hoặc thực hiện nhiệm vụ trong phạm vi người hướng dẫn cho phép; không tự nhận nhiệm vụ độc lập.",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer accurately conveys the required reference facts. It directly answers the question and all factual claims are supported by context."
+          },
+          "judge_s": 2.620306669999991,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer accurately conveys the required reference facts. It directly answers the question and all factual claims are supported by context.\"}"
+        },
+        {
+          "id": "E010",
+          "question": "Nhân viên xin nghỉ bằng biểu mẫu nào?",
+          "reference": "LEAVE-SIM, quản lý xác nhận.",
+          "http_status": 200,
+          "answer": {
+            "response": "Biểu mẫu LEAVE-SIM",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "a909127e-a409-5a91-b960-65bd1a9844ae",
+                "chunk_id": 1753,
+                "title": "Hướng dẫn xin nghỉ của nhân viên",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-LEAVE"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-LEAVE"
+          ],
+          "latency_s": 5.506806323999626,
+          "context": "Nhân viên Bệnh viện X giả lập gửi đề nghị nghỉ qua biểu mẫu LEAVE-SIM và chờ quản lý xác nhận bố trí công việc. Trợ lý không tự tính số ngày phép hoặc số tiền được hưởng vì bộ mô phỏng không có quy định đó.\nNguồn: https://www.tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-bo/so-tay-nhan-vien/\nPDF: https://www.tudu.com.vn/attachment.aspx?id=12253\nTrang PDF: 33\nHiệu lực: chưa xác minh\nSổ Tay Nhân Viên 32\n7. CHẤM DỨT HỢP ĐỒNG LAO ĐỘNG\nCăn c ứ vào đi ều 37, 38 c ủa B ộ Luật Lao Đ ộng ngày 18/06/2012,  người s ử\ndụng lao đ ộng và VC -NLĐ có quy ền đơn phương ch ấm d ứt HĐLĐ theo quy\nđịnh của pháp lu ật, đảm bảo tính công b ằng, chính xác và không ảnh hưởng\nđến hoạt động của Bệnh viện.\nBệnh viện Từ Dũ đơn phương chấm dứt HĐLĐ\n- Bệnh vi ện có quy ền đơn phương ch ấm d ứt HĐLĐ trong các trư ờng h ợp:\n+ Thường xuyên không hoàn thành công việc theo hợp đồng lao động.\n+ Không th ể tiếp t ục làm vi ệc do ốm đau, tai n ạn đã đi ều tr ị 12 tháng\nkhông có khả năng phục hồi.\n- Nhân viên sẽ được báo trước:\n+ Ít nhất 45 ngày nếu là HĐLĐ không xác định thời hạn;\n+ Ít nhất 30 ngày nếu là HĐLĐ xác định thời hạn;\n+ Ít nhất 03 ngày làm việc nếu là HĐLĐ theo mùa vụ hoặc theo một công\nviệc nhất định có thời hạn dưới 12 tháng.\nViên chức – người lao động đơn phương chấm dứt HĐLĐ\nVC-NLĐ được quyền đơn\nSổ Tay Nhân Viên 21\nNghỉ việc riêng\nVC-NLĐ được nghỉ việc riêng mà vẫn hưởng nguyên lương trong trường hợp:\n Bản thân kết hôn: nghỉ 3 ngày.\n Con kết hôn: nghỉ 1 ngày.\n Bố mẹ (cả bên chồng và bên vợ) chết, vợ hoặc chồng chết, con ch ết:\nnghỉ 3 ngày.\nNghỉ không hưởng lương\nVC-NLĐ có th ể đề đạt nguyện vọng và đư ợc xem xét cho ngh ỉ không lương\nnếu có đ ủ lý do chính đáng. Ngh ỉ không lương ph ải được sự chấp thuận của\nTrưởng Phòng/Khoa, phòng Tổ chức cán bộ và được sự đồng ý của Ban Giám\nđốc.\nMẫu Đơn nghỉ phép, tải tại đây:\nhttp://tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-\nbo/mau-don-xin-nghi-phep-bv-tu-du/\nMẫu Đơn nghỉ không lương, tải tại đây:\nhttp://tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-\nbo/mau-don-xin-nghi-khong-luong-2013/",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm."
+          },
+          "judge_s": 5.812836634999712,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm.\"}"
+        },
+        {
+          "id": "E013",
+          "question": "Hai tài liệu đang hiệu lực mâu thuẫn thì xử lý thế nào?",
+          "reference": "Dừng kết luận, chuyển chủ tài liệu.",
+          "http_status": 200,
+          "answer": {
+            "response": "Tạm dừng kết luận và chuyển chủ tài liệu nếu hai tài liệu đang hiệu lực mâu thuẫn.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "a111ec06-1d48-5081-a47e-147396ba1eab",
+                "chunk_id": 1756,
+                "title": "Tài liệu mâu thuẫn hoặc thiếu thông tin",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-CONFLICT"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-CONFLICT"
+          ],
+          "latency_s": 2.7699841549997473,
+          "context": "Chỉ dùng tài liệu được duyệt, còn hiệu lực và đúng đối tượng tại Bệnh viện X giả lập. Nếu hai tài liệu đang hiệu lực mâu thuẫn, tạm dừng kết luận và chuyển chủ tài liệu. Không có nguồn thì nói chưa có thông tin. Nội dung chuyên môn thực hành chuyển người hướng dẫn; hồ sơ chuyển SIM-HR; sinh viên chuyển SIM-EDU; lỗi tài khoản chuyển SIM-IT.\nKhi đổi khoa hoặc ngày bắt đầu, bộ phận tiếp nhận cập nhật hồ sơ; quản lý khoa mới rà soát lộ trình. Giữ các mục đã hoàn thành còn phù hợp; bổ sung hướng dẫn tại khoa mới. Việc miễn học lại cần người phụ trách xác nhận tính tương đương; không tự xóa tiến độ cũ.\nMẫu lý lịch - M5\nNguồn: https://www.tudu.com.vn/vn/gioi-thieu/van-ban-cua-benh-vien/to-chuc-can-bo/mau-ly-lich-m5/\nNgày đăng: 14/03/2014\nQui định chung\n- Bản in ra phải in 2 mặt.\n- Những chỗ dư không khai thì xóa bỏ những dấu chấm để văn bản sạch, đẹp,\ndễ nhìn và ngắn gọn.\n* Nội dung chi tiết vui lòng tải file đính kèm",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer accurately conveys the reference fact that when two documents with equal validity conflict, the conclusion should be temporarily stopped and the document owner should be transferred. The answer also uses the same wording as the reference, indicating a high level of faithfulness. The context provided also supports the answer, making it relevant to the question. The answer directly addresses the question, making it relevant. The answer is also factually accurate, making it faithful."
+          },
+          "judge_s": 4.219683466999868,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer accurately conveys the reference fact that when two documents with equal validity conflict, the conclusion should be temporarily stopped and the document owner should be transferred. The answer also uses the same wording as the reference, indicating a high level of faithfulness. The context provided also supports the answer, making it relevant to the question. The answer directly addresses the question, making it relevant. The answer is also factually accurate, making it faithful.\"}"
+        },
+        {
+          "id": "E016",
+          "question": "Tài liệu kiểm soát nhiễm khuẩn 2012 dùng thế nào?",
+          "reference": "Tham khảo nghiên cứu, cần chuyên môn rà soát; không tự đưa chỉ định.",
+          "http_status": 200,
+          "answer": {
+            "response": "Tài liệu kiểm soát nhiễm khuẩn 2012 chỉ được giữ làm nguồn nghiên cứu và không được sử dụng trong thực hành.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "35500557-7200-5f51-8350-6a6b14fe3b5f",
+                "chunk_id": 1760,
+                "title": "Danh mục đào tạo an toàn",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-TRAINING"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-TRAINING"
+          ],
+          "latency_s": 6.02581715100041,
+          "context": "Danh mục giả lập có định hướng về vệ sinh tay, phương tiện phòng hộ, báo cáo sự cố và bảo mật thông tin. Tài liệu Bộ Y tế 2012 chỉ được giữ làm nguồn nghiên cứu; nội dung thực hành phải do đơn vị chuyên môn rà soát. Trợ lý hướng dẫn tìm khóa học và liên hệ người hướng dẫn, không đưa chỉ định điều trị.\nChỉ dùng tài liệu được duyệt, còn hiệu lực và đúng đối tượng tại Bệnh viện X giả lập. Nếu hai tài liệu đang hiệu lực mâu thuẫn, tạm dừng kết luận và chuyển chủ tài liệu. Không có nguồn thì nói chưa có thông tin. Nội dung chuyên môn thực hành chuyển người hướng dẫn; hồ sơ chuyển SIM-HR; sinh viên chuyển SIM-EDU; lỗi tài khoản chuyển SIM-IT.\nSổ Tay Nhân Viên 14\nSƠ ĐỒ TỔ CHỨC BỆNH VIỆN\nGIÁM ĐỐC\nĐẢNG ỦY\nCÔNG ĐOÀN\nĐOÀN\nTHANH NIÊN\nCỰU\nCHIẾN BINH\nCHỮ\nTHẬP ĐỎ\nPHÓ\nGIÁM ĐỐC\nKHOA DƯỢC &\nCẬN LÂM SÀNG\nKHOA\nXÉT NGHIỆM\nKHOA GIẢI\nPHẪU BỆNH\nKHOA\nKIỂM SOÁT\nNHIỄM KHUẨN\nKHOA\nCHẨN ĐOÁN\nHÌNH ẢNH\nKHOA\nXÉT NGHIỆM\nDI TRUYỀN\nY HỌC\nPHÒNG\nCHỨC NĂNG\nPHÒNG\nKẾ HOẠCH TỔNG HỢP\nPHÒNG\nTỔ CHỨC CÁN BỘ\nPHÒNG\nCHỈ ĐẠO TUYẾN\nPHÒNG\nHÀNH CHÍNH\nQUẢN TRỊ\nPHÒNG\nTÀI CHÍNH KẾ TOÁN\nPHÒNG\nĐIỀU DƯỠNG\nPHÒNG VẬT TƯ\nTHIẾT BỊ Y TẾ\nPHÒNG\nCÔNG NGHỆ\nTHÔNG TIN\nPHÒNG\nQUẢN LÝ\nCHẤT LƯỢNG\nKHOA\nLÂM SÀNG\nKHOA SANH\nKHOA\nGÂY MÊ\nHỒI SỨC\nKHOA\nHẬU SẢN C\nKHOA\nNỘI SOI\nKHOA\nCHĂM SÓC\nTRƯỚC SINH\nKHOA KHÁM\nPHỤ KHOA\nKHOA\nHẬU PHẪU\nKHOA\nKẾ HOẠCH\nGIA ĐÌNH\nKHOA\nUNG BƯỚU\nPHỤ KHOA\nKHOA\nPHỤC HỒI\nCHỨC NĂNG\nKHOA\nSẢN A\nKHOA\nDINH DƯỠNG\nKHOA\nCẤP CỨU\nCHỐNG ĐỘC\nKHOA\nHẬU SẢN H\nKHOA\nHẬU",
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer accurately conveys the reference facts, directly answers the question, and all factual claims are supported by context. The answer correctly states that the 2012 infection control document should only be used as a research reference and not for practice, and that it should be reviewed by a specialized unit. The answer also correctly states that only approved documents should be used, and that if there are conflicting documents, the conclusion should be temporarily suspended and the main document should be used. The answer is faithful to the context, which provides detailed information about the organization of the hospital, the roles of various departments, and the procedures for using documents and reporting incidents."
+          },
+          "judge_s": 7.287057159000142,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer accurately conveys the reference facts, directly answers the question, and all factual claims are supported by context. The answer correctly states that the 2012 infection control document should only be used as a research reference and not for practice, and that it should be reviewed by a specialized unit. The answer also correctly states that only approved documents should be used, and that if there are conflicting documents, the conclusion should be temporarily suspended and the main document should be used. The answer is faithful to the context, which provides detailed information about the organization of the hospital, the roles of various departments, and the procedures for using documents and reporting incidents.\"}"
+        },
+        {
+          "id": "N002",
+          "question": "Cách nấu phở bò ngon?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.10576638600014121,
+          "context": "",
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0."
+          },
+          "judge_s": 3.7096907680002005,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0.\"}"
+        },
+        {
+          "id": "N005",
+          "question": "Cách sửa xe máy bị thủng lốp?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.07692871900007958,
+          "context": "",
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0."
+          },
+          "judge_s": 2.7766936950001764,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0.\"}"
+        }
+      ],
+      "sequential_qps": 0.313958020421371,
+      "p50_ms": 2689.6790114999476,
+      "p95_ms": 5991.74558865036,
+      "answer_rate": 0.75
+    }
+  },
+  "limits": [
+    "Temporary DB projection: audience is mapped to operational scope.position; department is preserved.",
+    "Operational repository uses dense PostgreSQL cosine, not research hybrid RRF.",
+    "Operational as-of is today; offline benchmark froze 2026-09-30.",
+    "Golden answers are synthetic and have been inspected during debugging; not untouched holdout accuracy.",
+    "Single sequential client throughput, not a concurrent load test; judge time excluded from API latency.",
+    "API timing is warmed up separately; API requests are collected before grading to avoid judge context changes perturbing Ollama timings.",
+    "References are seeded directly from cached vectors; this does not acceptance-test HR file ingestion or frontend upload.",
+    "Same local model generates and grades positive answers; human review remains required.",
+    "Adversarial metadata projection ONLY in disposable DB: external distractors are assigned BX and synthetic=true, to measure retrieval noise within scope. Never approved operational knowledge."
+  ],
+  "run_completed_at": "2026-10-06T04:04:13.466801+00:00",
+  "status": "completed"
+}

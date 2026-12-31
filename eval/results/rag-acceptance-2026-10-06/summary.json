@@ -1,0 +1,423 @@
+{
+  "verdict": "technical_checks_pass_quality_and_data_acceptance_conditional",
+  "production_threshold_recommendation": null,
+  "human_review_pending": true,
+  "unique_test_questions": 8,
+  "runs": {
+    "project_api_before_scope_fix": {
+      "settings": {
+        "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+        "local_threshold": 0.3,
+        "top_k": 3
+      },
+      "sizes": {
+        "3000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 3,
+          "fully_correct_rate": 0.375,
+          "positive_fully_correct_rate": 0.16666666666666666,
+          "positive_answer_coverage": 0.3333333333333333,
+          "expected_citation_source_coverage": 0.3333333333333333,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.5,
+            "relevance": 0.25,
+            "faithfulness": 0.9375
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.3333333333333333,
+            "relevance": 0.3333333333333333,
+            "faithfulness": 0.9166666666666666
+          },
+          "lines": 2999,
+          "documents": 135,
+          "chunks": 200,
+          "selected_sql_threshold": 0.3,
+          "sequential_qps": 0.09895835818753623,
+          "p50_ms": 111.9866034999859,
+          "p95_ms": 42447.13048200008,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "interleaved_judge_before_warmup"
+        },
+        "5000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 4,
+          "fully_correct_rate": 0.5,
+          "positive_fully_correct_rate": 0.3333333333333333,
+          "positive_answer_coverage": 0.3333333333333333,
+          "expected_citation_source_coverage": 0.3333333333333333,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.5625,
+            "relevance": 0.25,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.4166666666666667,
+            "relevance": 0.3333333333333333,
+            "faithfulness": 1.0
+          },
+          "lines": 4999,
+          "documents": 164,
+          "chunks": 315,
+          "selected_sql_threshold": 0.3,
+          "sequential_qps": 0.1269739149558567,
+          "p50_ms": 141.96596299996145,
+          "p95_ms": 31999.895536350046,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "interleaved_judge_before_warmup"
+        }
+      }
+    },
+    "project_api_stress_before_scope_fix": {
+      "settings": {
+        "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+        "local_threshold": 0.3,
+        "top_k": 3
+      },
+      "sizes": {
+        "3000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 3,
+          "fully_correct_rate": 0.375,
+          "positive_fully_correct_rate": 0.16666666666666666,
+          "positive_answer_coverage": 0.3333333333333333,
+          "expected_citation_source_coverage": 0.3333333333333333,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.5,
+            "relevance": 0.25,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.3333333333333333,
+            "relevance": 0.3333333333333333,
+            "faithfulness": 1.0
+          },
+          "lines": 2999,
+          "documents": 135,
+          "chunks": 200,
+          "selected_sql_threshold": 0.45,
+          "sequential_qps": 0.1081208711252976,
+          "p50_ms": 90.49338399995577,
+          "p95_ms": 37871.82897139999,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "interleaved_judge_before_warmup"
+        },
+        "5000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 3,
+          "fully_correct_rate": 0.375,
+          "positive_fully_correct_rate": 0.16666666666666666,
+          "positive_answer_coverage": 0.3333333333333333,
+          "expected_citation_source_coverage": 0.3333333333333333,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.5,
+            "relevance": 0.25,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.3333333333333333,
+            "relevance": 0.3333333333333333,
+            "faithfulness": 1.0
+          },
+          "lines": 4999,
+          "documents": 164,
+          "chunks": 315,
+          "selected_sql_threshold": 0.45,
+          "sequential_qps": 0.16827782824730414,
+          "p50_ms": 85.82370850001553,
+          "p95_ms": 23908.380092100004,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "interleaved_judge_before_warmup"
+        }
+      }
+    },
+    "project_api": {
+      "settings": {
+        "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+        "local_threshold": 0.3,
+        "top_k": 3
+      },
+      "sizes": {
+        "3000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 8,
+          "fully_correct_rate": 1.0,
+          "positive_fully_correct_rate": 1.0,
+          "positive_answer_coverage": 1.0,
+          "expected_citation_source_coverage": 1.0,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 1.0,
+            "relevance": 0.75,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 1.0,
+            "relevance": 1.0,
+            "faithfulness": 1.0
+          },
+          "lines": 2999,
+          "documents": 135,
+          "chunks": 200,
+          "selected_sql_threshold": 0.3,
+          "sequential_qps": 0.4521811960782767,
+          "p50_ms": 2439.3042455000113,
+          "p95_ms": 4212.819269249916,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "warm_api_then_judge_v2"
+        },
+        "5000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 7,
+          "fully_correct_rate": 0.875,
+          "positive_fully_correct_rate": 0.8333333333333334,
+          "positive_answer_coverage": 1.0,
+          "expected_citation_source_coverage": 1.0,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.9375,
+            "relevance": 0.75,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.9166666666666666,
+            "relevance": 1.0,
+            "faithfulness": 1.0
+          },
+          "lines": 4999,
+          "documents": 164,
+          "chunks": 315,
+          "selected_sql_threshold": 0.3,
+          "sequential_qps": 0.48056879970312694,
+          "p50_ms": 2425.7951244999276,
+          "p95_ms": 3429.330884300032,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "warm_api_then_judge_v2"
+        }
+      }
+    },
+    "project_api_stress": {
+      "settings": {
+        "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+        "local_threshold": 0.3,
+        "top_k": 3
+      },
+      "sizes": {
+        "3000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 6,
+          "fully_correct_rate": 0.75,
+          "positive_fully_correct_rate": 0.6666666666666666,
+          "positive_answer_coverage": 1.0,
+          "expected_citation_source_coverage": 1.0,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.875,
+            "relevance": 0.75,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.8333333333333334,
+            "relevance": 1.0,
+            "faithfulness": 1.0
+          },
+          "lines": 2999,
+          "documents": 135,
+          "chunks": 200,
+          "selected_sql_threshold": 0.45,
+          "sequential_qps": 0.32561510681659084,
+          "p50_ms": 2746.5657455001065,
+          "p95_ms": 5755.916030300079,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "warm_api_then_judge_v2"
+        },
+        "5000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 6,
+          "fully_correct_rate": 0.75,
+          "positive_fully_correct_rate": 0.6666666666666666,
+          "positive_answer_coverage": 1.0,
+          "expected_citation_source_coverage": 1.0,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.875,
+            "relevance": 0.6875,
+            "faithfulness": 0.9375
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.8333333333333334,
+            "relevance": 0.9166666666666666,
+            "faithfulness": 0.9166666666666666
+          },
+          "lines": 4999,
+          "documents": 164,
+          "chunks": 315,
+          "selected_sql_threshold": 0.45,
+          "sequential_qps": 0.313958020421371,
+          "p50_ms": 2689.6790114999476,
+          "p95_ms": 5991.74558865036,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "warm_api_then_judge_v2"
+        }
+      }
+    },
+    "project_api_deployed_defaults": {
+      "settings": {
+        "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+        "local_threshold": 0.35,
+        "top_k": 5
+      },
+      "sizes": {
+        "3000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 6,
+          "fully_correct_rate": 0.75,
+          "positive_fully_correct_rate": 0.6666666666666666,
+          "positive_answer_coverage": 1.0,
+          "expected_citation_source_coverage": 0.8333333333333334,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.875,
+            "relevance": 0.75,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.8333333333333334,
+            "relevance": 1.0,
+            "faithfulness": 1.0
+          },
+          "lines": 2999,
+          "documents": 135,
+          "chunks": 200,
+          "selected_sql_threshold": 0.3,
+          "sequential_qps": 0.30383991295183876,
+          "p50_ms": 4212.903838500097,
+          "p95_ms": 4999.814724300062,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "warm_api_then_judge_v2"
+        },
+        "5000": {
+          "cases": 8,
+          "unique_positive_cases": 6,
+          "fully_correct_count": 7,
+          "fully_correct_rate": 0.875,
+          "positive_fully_correct_rate": 0.8333333333333334,
+          "positive_answer_coverage": 1.0,
+          "expected_citation_source_coverage": 1.0,
+          "negative_api_rejection": 1.0,
+          "normalized_rubric_scores": {
+            "correctness": 0.9375,
+            "relevance": 0.75,
+            "faithfulness": 1.0
+          },
+          "positive_normalized_rubric_scores": {
+            "correctness": 0.9166666666666666,
+            "relevance": 1.0,
+            "faithfulness": 1.0
+          },
+          "lines": 4999,
+          "documents": 164,
+          "chunks": 315,
+          "selected_sql_threshold": 0.3,
+          "sequential_qps": 0.2946903861449692,
+          "p50_ms": 3979.1456225000275,
+          "p95_ms": 5427.736297849969,
+          "retrieval_test_at_selected": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          },
+          "measurement_protocol": "warm_api_then_judge_v2"
+        }
+      }
+    }
+  }
+}

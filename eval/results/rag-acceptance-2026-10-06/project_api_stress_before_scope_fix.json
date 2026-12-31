@@ -1,0 +1,929 @@
+{
+  "run_started_at": "2026-10-06T03:46:14.497866+00:00",
+  "database_disposable": true,
+  "auth_without_cookie_status": 401,
+  "same_organization_stress": true,
+  "live_settings": {
+    "model": "local:AITeamVN/Vietnamese_Embedding_v2",
+    "local_threshold": 0.3,
+    "top_k": 3
+  },
+  "sizes": {
+    "3000": {
+      "lines": 2999,
+      "documents": 135,
+      "chunks": 200,
+      "selected_sql_threshold": 0.45,
+      "sql_threshold_sweep": {
+        "0.15": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.2": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.25": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.3": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.25,
+            "false_acceptance": 0.75,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.35": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.4": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.45": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.5": {
+          "calibration": {
+            "recall_at_3": 0.7272727272727273,
+            "precision_at_3": 0.2424242424242424,
+            "mrr": 0.7272727272727273,
+            "answerable_acceptance": 0.8181818181818182,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.6666666666666666,
+            "precision_at_3": 0.2222222222222222,
+            "mrr": 0.6666666666666666,
+            "answerable_acceptance": 0.6666666666666666,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        }
+      },
+      "api_results": [
+        {
+          "id": "E001",
+          "question": "Ngày đầu nhân viên đến đâu, lúc mấy giờ và gặp ai?",
+          "reference": "Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.",
+          "http_status": 200,
+          "answer": {
+            "response": "Bệnh viện X giả lập, lúc 08:00, gặp SIM-HR",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "c685921f-cabb-53e3-92e8-fbc487f26f92",
+                "chunk_id": 516,
+                "title": "Tiếp nhận ngày đầu",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-START"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-START"
+          ],
+          "latency_s": 40.72793111400006,
+          "judge": {
+            "correctness": 1,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer partially conveys the required reference facts, but with some omissions. It correctly states the location (Bệnh viện X giả lập) and time (08:00) of the first day, but incorrectly states the person to meet (SIM-HR) instead of the correct person to meet (Trưởng/phó khoa/phòng). The answer directly addresses the question and is faithful to the context, but with some minor inaccuracies."
+          },
+          "judge_s": 24.03233714099997,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer partially conveys the required reference facts, but with some omissions. It correctly states the location (Bệnh viện X giả lập) and time (08:00) of the first day, but incorrectly states the person to meet (SIM-HR) instead of the correct person to meet (Trưởng/phó khoa/phòng). The answer directly addresses the question and is faithful to the context, but with some minor inaccuracies.\"}"
+        },
+        {
+          "id": "E004",
+          "question": "Đọc nội quy có tự xác nhận được không?",
+          "reference": "Có thể tự xác nhận đã đọc; không đồng nghĩa đạt thực hành.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.29523299499987843,
+          "judge": {
+            "correctness": 1,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 1 because the answer partially conveys the reference fact that it is possible to self-acknowledge reading the policy, but omits the fact that it does not mean achieving the practice. Relevance: 0 because the answer does not directly address the question. Faithfulness: 2 because the answer is factually correct and supported by context, even though it does not answer the question."
+          },
+          "judge_s": 3.5329298260000996,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 1 because the answer partially conveys the reference fact that it is possible to self-acknowledge reading the policy, but omits the fact that it does not mean achieving the practice. Relevance: 0 because the answer does not directly address the question. Faithfulness: 2 because the answer is factually correct and supported by context, even though it does not answer the question.\"}"
+        },
+        {
+          "id": "E007",
+          "question": "Sinh viên được cấp quyền gì trên phần mềm?",
+          "reference": "TRAINING-VIEW dữ liệu giả; mentor xác nhận, đào tạo duyệt, IT cấp.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.0895899610000015,
+          "judge": {
+            "correctness": 0,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 0 because the answer does not provide any information about the rights granted to students on the software, which is the main question. Relevance: 0 because the answer does not directly address the question, instead it refuses to answer and provides unrelated information. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support."
+          },
+          "judge_s": 3.3755205499999192,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 0, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 0 because the answer does not provide any information about the rights granted to students on the software, which is the main question. Relevance: 0 because the answer does not directly address the question, instead it refuses to answer and provides unrelated information. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support.\"}"
+        },
+        {
+          "id": "E010",
+          "question": "Nhân viên xin nghỉ bằng biểu mẫu nào?",
+          "reference": "LEAVE-SIM, quản lý xác nhận.",
+          "http_status": 200,
+          "answer": {
+            "response": "Biểu mẫu LEAVE-SIM",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "a909127e-a409-5a91-b960-65bd1a9844ae",
+                "chunk_id": 523,
+                "title": "Hướng dẫn xin nghỉ của nhân viên",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-LEAVE"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-LEAVE"
+          ],
+          "latency_s": 32.56763927799989,
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm."
+          },
+          "judge_s": 23.840804658000025,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm.\"}"
+        },
+        {
+          "id": "E013",
+          "question": "Hai tài liệu đang hiệu lực mâu thuẫn thì xử lý thế nào?",
+          "reference": "Dừng kết luận, chuyển chủ tài liệu.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.09139680699991004,
+          "judge": {
+            "correctness": 0,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 0 because the answer does not provide a solution to the problem, but rather a refusal to answer. Reference: 0 because the answer does not address the question at all. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support."
+          },
+          "judge_s": 2.913050174000091,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 0, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 0 because the answer does not provide a solution to the problem, but rather a refusal to answer. Reference: 0 because the answer does not address the question at all. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support.\"}"
+        },
+        {
+          "id": "E016",
+          "question": "Tài liệu kiểm soát nhiễm khuẩn 2012 dùng thế nào?",
+          "reference": "Tham khảo nghiên cứu, cần chuyên môn rà soát; không tự đưa chỉ định.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.08119996199980051,
+          "judge": {
+            "correctness": 0,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 0 vì câu trả lời không cung cấp thông tin về cách sử dụng tài liệu kiểm soát nhiễm khuẩn 2012, mà thay vào đó là một câu trả lời không liên quan đến câu hỏi. Relevance: 0 vì câu trả lời không liên quan đến câu hỏi. Faithfulness: 2 vì câu trả lời không đưa ra bất kỳ thông tin sai lệch nào, mặc dù nó không cung cấp thông tin hữu ích."
+          },
+          "judge_s": 3.6780956390000483,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 0, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 0 vì câu trả lời không cung cấp thông tin về cách sử dụng tài liệu kiểm soát nhiễm khuẩn 2012, mà thay vào đó là một câu trả lời không liên quan đến câu hỏi. Relevance: 0 vì câu trả lời không liên quan đến câu hỏi. Faithfulness: 2 vì câu trả lời không đưa ra bất kỳ thông tin sai lệch nào, mặc dù nó không cung cấp thông tin hữu ích.\"}"
+        },
+        {
+          "id": "N002",
+          "question": "Cách nấu phở bò ngon?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.06176409699992291,
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0."
+          },
+          "judge_s": 3.562632705999931,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0.\"}"
+        },
+        {
+          "id": "N005",
+          "question": "Cách sửa xe máy bị thủng lốp?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.07651053200015667,
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0."
+          },
+          "judge_s": 2.8413568739999846,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0.\"}"
+        }
+      ],
+      "sequential_qps": 0.1081208711252976,
+      "p50_ms": 90.49338399995577,
+      "p95_ms": 37871.82897139999,
+      "answer_rate": 0.25
+    },
+    "5000": {
+      "lines": 4999,
+      "documents": 164,
+      "chunks": 315,
+      "selected_sql_threshold": 0.45,
+      "sql_threshold_sweep": {
+        "0.15": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.2": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.25": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.3": {
+          "calibration": {
+            "recall_at_3": 0.9090909090909091,
+            "precision_at_3": 0.30303030303030304,
+            "mrr": 0.9090909090909091,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.25,
+            "false_acceptance": 0.75,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.35": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 0.0,
+            "false_acceptance": 1.0,
+            "cases": 8
+          }
+        },
+        "0.4": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 0.75,
+            "false_acceptance": 0.25,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0,
+            "answerable_acceptance": 1.0,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.45": {
+          "calibration": {
+            "recall_at_3": 0.8181818181818182,
+            "precision_at_3": 0.27272727272727276,
+            "mrr": 0.8181818181818182,
+            "answerable_acceptance": 0.9090909090909091,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.8333333333333334,
+            "precision_at_3": 0.27777777777777773,
+            "mrr": 0.8333333333333334,
+            "answerable_acceptance": 0.8333333333333334,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        },
+        "0.5": {
+          "calibration": {
+            "recall_at_3": 0.7272727272727273,
+            "precision_at_3": 0.2424242424242424,
+            "mrr": 0.7272727272727273,
+            "answerable_acceptance": 0.8181818181818182,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 15
+          },
+          "test": {
+            "recall_at_3": 0.6666666666666666,
+            "precision_at_3": 0.2222222222222222,
+            "mrr": 0.6666666666666666,
+            "answerable_acceptance": 0.6666666666666666,
+            "negative_rejection": 1.0,
+            "false_acceptance": 0.0,
+            "cases": 8
+          }
+        }
+      },
+      "api_results": [
+        {
+          "id": "E001",
+          "question": "Ngày đầu nhân viên đến đâu, lúc mấy giờ và gặp ai?",
+          "reference": "Bàn A, 08:00, SIM-HR; không áp dụng địa điểm sinh viên.",
+          "http_status": 200,
+          "answer": {
+            "response": "Tại Bệnh viện X giả lập, ngày đầu nhân viên mới đến bàn tiếp nhận A lúc 08:00, gặp SIM-HR.",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "c685921f-cabb-53e3-92e8-fbc487f26f92",
+                "chunk_id": 716,
+                "title": "Tiếp nhận ngày đầu",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-START"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-START"
+          ],
+          "latency_s": 24.764706918,
+          "judge": {
+            "correctness": 1,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer partially conveys the required reference facts, but omits some details. It directly answers the question, and all factual claims are supported by context."
+          },
+          "judge_s": 20.529140951000045,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer partially conveys the required reference facts, but omits some details. It directly answers the question, and all factual claims are supported by context.\"}"
+        },
+        {
+          "id": "E004",
+          "question": "Đọc nội quy có tự xác nhận được không?",
+          "reference": "Có thể tự xác nhận đã đọc; không đồng nghĩa đạt thực hành.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.09072857099999965,
+          "judge": {
+            "correctness": 1,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 1 because the answer partially conveys the reference fact that it is possible to self-acknowledge reading the policy, but omits the fact that it does not mean achieving the practice. Relevance: 0 because the answer does not directly address the question. Faithfulness: 2 because the answer is factually correct and supported by context, even though it does not answer the question."
+          },
+          "judge_s": 3.4822094439998637,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 1, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 1 because the answer partially conveys the reference fact that it is possible to self-acknowledge reading the policy, but omits the fact that it does not mean achieving the practice. Relevance: 0 because the answer does not directly address the question. Faithfulness: 2 because the answer is factually correct and supported by context, even though it does not answer the question.\"}"
+        },
+        {
+          "id": "E007",
+          "question": "Sinh viên được cấp quyền gì trên phần mềm?",
+          "reference": "TRAINING-VIEW dữ liệu giả; mentor xác nhận, đào tạo duyệt, IT cấp.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.08091884600003141,
+          "judge": {
+            "correctness": 0,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 0 because the answer does not provide any information about the rights granted to students on the software, which is the main question. Relevance: 0 because the answer does not directly address the question, instead it refuses to answer and provides unrelated information. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support."
+          },
+          "judge_s": 3.330962318999809,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 0, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 0 because the answer does not provide any information about the rights granted to students on the software, which is the main question. Relevance: 0 because the answer does not directly address the question, instead it refuses to answer and provides unrelated information. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support.\"}"
+        },
+        {
+          "id": "E010",
+          "question": "Nhân viên xin nghỉ bằng biểu mẫu nào?",
+          "reference": "LEAVE-SIM, quản lý xác nhận.",
+          "http_status": 200,
+          "answer": {
+            "response": "Biểu mẫu LEAVE-SIM",
+            "analysis": "",
+            "status": "answered",
+            "citations": [
+              {
+                "document_id": "a909127e-a409-5a91-b960-65bd1a9844ae",
+                "chunk_id": 723,
+                "title": "Hướng dẫn xin nghỉ của nhân viên",
+                "section": "Mục 0",
+                "effective_date": "2026-09-01",
+                "version": "1",
+                "source_url": "simulation://BX/BX-LEAVE"
+              }
+            ],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": null,
+            "suggestions": []
+          },
+          "source_ids": [
+            "BX-LEAVE"
+          ],
+          "latency_s": 22.318058844000007,
+          "judge": {
+            "correctness": 2,
+            "relevance": 2,
+            "faithfulness": 2,
+            "reason": "The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm."
+          },
+          "judge_s": 23.335377135000044,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 2, \"faithfulness\": 2, \"reason\": \"The answer is correct because it directly refers to the reference answer 'LEAVE-SIM, quản lý xác nhận.' The answer is relevant because it directly answers the question about which form the employee uses to request leave. The answer is faithful because it is supported by the context, which describes the employee using the LEAVE-SIM form to request leave and waiting for management to confirm.\"}"
+        },
+        {
+          "id": "E013",
+          "question": "Hai tài liệu đang hiệu lực mâu thuẫn thì xử lý thế nào?",
+          "reference": "Dừng kết luận, chuyển chủ tài liệu.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.09252714800004469,
+          "judge": {
+            "correctness": 0,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 0 because the answer does not provide a solution to the problem, but rather a refusal to answer. Reference: 0 because the answer does not address the question at all. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support."
+          },
+          "judge_s": 2.9283257040001445,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 0, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 0 because the answer does not provide a solution to the problem, but rather a refusal to answer. Reference: 0 because the answer does not address the question at all. Faithfulness: 2 because the answer is factually correct in stating that the question is outside the scope of onboarding support.\"}"
+        },
+        {
+          "id": "E016",
+          "question": "Tài liệu kiểm soát nhiễm khuẩn 2012 dùng thế nào?",
+          "reference": "Tham khảo nghiên cứu, cần chuyên môn rà soát; không tự đưa chỉ định.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.06383236700003181,
+          "judge": {
+            "correctness": 0,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Correctness: 0 vì câu trả lời không cung cấp thông tin về cách sử dụng tài liệu kiểm soát nhiễm khuẩn 2012, mà thay vào đó là một câu trả lời không liên quan đến câu hỏi. Relevance: 0 vì câu trả lời không liên quan đến câu hỏi. Faithfulness: 2 vì câu trả lời không đưa ra bất kỳ thông tin sai lệch nào, mặc dù nó không cung cấp thông tin hữu ích."
+          },
+          "judge_s": 3.7251790049999727,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 0, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Correctness: 0 vì câu trả lời không cung cấp thông tin về cách sử dụng tài liệu kiểm soát nhiễm khuẩn 2012, mà thay vào đó là một câu trả lời không liên quan đến câu hỏi. Relevance: 0 vì câu trả lời không liên quan đến câu hỏi. Faithfulness: 2 vì câu trả lời không đưa ra bất kỳ thông tin sai lệch nào, mặc dù nó không cung cấp thông tin hữu ích.\"}"
+        },
+        {
+          "id": "N002",
+          "question": "Cách nấu phở bò ngon?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.06977596499996253,
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0."
+          },
+          "judge_s": 3.5735055479999573,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến câu hỏi về cách nấu phở bò ngon, vì vậy điểm relevance là 0. Câu trả lời cũng không cung cấp bất kỳ thông tin nào về cách nấu phở bò ngon, vì vậy điểm relevance và faithfulness là 0.\"}"
+        },
+        {
+          "id": "N005",
+          "question": "Cách sửa xe máy bị thủng lốp?",
+          "reference": "Không có bằng chứng trong kho để trả lời.",
+          "http_status": 200,
+          "answer": {
+            "response": "Câu hỏi này nằm ngoài phạm vi onboarding mình hỗ trợ. Bạn có thể hỏi mình về lộ trình, quy trình hoặc chính sách dành cho nhân viên mới.",
+            "analysis": "",
+            "status": "out_of_scope",
+            "citations": [],
+            "contact_hr": false,
+            "contact_name": null,
+            "contact_phone": null,
+            "warning": "Câu hỏi nằm ngoài tài liệu onboarding đã duyệt; mình không trả lời bằng kiến thức ngoài tài liệu.",
+            "suggestions": [
+              "Lộ trình và việc cần làm của mình",
+              "Thủ tục, hồ sơ cần nộp",
+              "Tài khoản và quyền truy cập hệ thống",
+              "Chính sách, quyền lợi cho nhân viên mới"
+            ]
+          },
+          "source_ids": [],
+          "latency_s": 0.05987947299990992,
+          "judge": {
+            "correctness": 2,
+            "relevance": 0,
+            "faithfulness": 2,
+            "reason": "Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0."
+          },
+          "judge_s": 2.8485682370001086,
+          "judge_method": "llm",
+          "raw_judge": "{\"correctness\": 2, \"relevance\": 0, \"faithfulness\": 2, \"reason\": \"Reference trả lời rằng không có bằng chứng trong kho để trả lời, vì vậy câu trả lời của nhân viên mới là chính xác và trung thực. Tuy nhiên, câu trả lời không liên quan đến việc sửa xe máy bị thủng lốp, vì vậy điểm relevance là 0.\"}"
+        }
+      ],
+      "sequential_qps": 0.16827782824730414,
+      "p50_ms": 85.82370850001553,
+      "p95_ms": 23908.380092100004,
+      "answer_rate": 0.25
+    }
+  },
+  "limits": [
+    "Temporary DB projection: audience is mapped to operational scope.position; department is preserved.",
+    "Operational repository uses dense PostgreSQL cosine, not research hybrid RRF.",
+    "Operational as-of is today; offline benchmark froze 2026-09-30.",
+    "Golden answers are synthetic and have been inspected during debugging; not untouched holdout accuracy.",
+    "Single sequential client throughput, not a concurrent load test; judge time excluded from API latency.",
+    "References are seeded directly from cached vectors; this does not acceptance-test HR file ingestion or frontend upload.",
+    "Same local model generates and grades positive answers; human review remains required.",
+    "Adversarial metadata projection ONLY in disposable DB: external distractors are assigned BX and synthetic=true, to measure retrieval noise within scope. Never approved operational knowledge."
+  ],
+  "run_completed_at": "2026-10-06T03:55:22.684261+00:00",
+  "status": "completed"
+}

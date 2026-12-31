@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop, dev]
+  pull_request:
+    branches: [main]
+
+env:
+  DATABASE_URL: postgresql://p145:p145@localhost:5432/p145
+  JWT_SECRET: ci-only-secret
+  OPENAI_API_KEY: test-key
+  APP_ENV: test
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: p145
+          POSTGRES_PASSWORD: p145
+          POSTGRES_DB: p145
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint with ruff
+        run: ruff check src/backend tests db
+
+      - name: Migrate
+        run: alembic upgrade head
+
+      - name: Kiểm chứng schema (ARCHITECTURE §4.5)
+        run: |
+          base="${DATABASE_URL%/p145}"
+          psql "$DATABASE_URL" -q -c "CREATE DATABASE p145_check;"
+          psql "$base/p145_check" -q -v ON_ERROR_STOP=1 -f db/schema.sql
+          psql "$base/p145_check" -tA -f db/check_schema.sql | tee check.out
+          ! grep -q FAIL check.out
+
+      - name: Run tests
+        run: pytest -v --tb=short

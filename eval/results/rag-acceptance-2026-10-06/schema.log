@@ -1,0 +1,49 @@
+=== Ràng buộc nghiệp vụ ===
+ok  Chỉ 1 lộ trình active mỗi nhân viên
+ok  Lộ trình cũ archived vẫn thêm được
+ok  done phải có completed_at
+ok  source_key không trùng trong 1 plan
+ok  nhiều mục HR thêm tay (source_key NULL) vẫn được
+ok  idempotency_key duy nhất
+ok  không gán phản ánh cho chính người bị phản ánh
+ok  gán cho HR khác thì được
+ok  từ chối phải có lý do
+ok  không nhắc quá 3 lần
+ok  UNIQUE NULLS NOT DISTINCT chặn bộ yêu cầu trùng
+=== Xuất xứ yêu cầu: có tài liệu thì phải có câu trích, và ngược lại ===
+ok  tài liệu không có câu trích bị chặn
+ok  câu trích không có tài liệu bị chặn
+=== Nguồn gốc mục lộ trình: agent không tạo được mục bắt buộc ===
+ok  mục phủ yêu cầu phải có source_key
+ok  mục phủ yêu cầu luôn bắt buộc
+ok  mục của agent không được bắt buộc
+ok  mục của agent chỉ tự xác nhận (self)
+ok  mục agent không bắt buộc, self thì được
+ok  origin ngoài danh sách bị chặn
+=== Nhập lô CV ===
+ok  cờ ngoài danh sách bị chặn
+ok  dòng created phải gắn nhân viên đã tạo
+ok  dòng created không được giữ văn bản CV
+ok  dòng rejected không được giữ hồ sơ năng lực
+ok  dòng created đã xoá CV thì được
+ok  một nhân viên không được tạo từ hai dòng
+=== Kho RAG nghiên cứu / mô phỏng ===
+ok  namespace ngoài research/simulation bị chặn
+ok  collection simulation hợp lệ
+ok  đoạn trỏ tới collection không tồn tại bị chặn
+ok  đoạn thuộc collection có thật thì được, vector không cố định số chiều
+ok  thông báo nhanh phải có cửa sổ hiệu lực hợp lệ
+=== Truy vấn RAG (§4.4) — chỉ D1 được trả về ===
+D1 áp dụng tất cả|low
+=== Sinh lại lộ trình (§4.4) — bước 1: mang sang mọi mục đã xong ===
+|agent|done|2026-09-17
+health-check|requirement|done|2026-09-18
+=== Bước 2: yêu cầu của bộ mới chưa được mục đã xong nào phủ ===
+his-access
+infection-training
+=== Kiểm chứng ===
+ok  yêu cầu đã xong được giữ nguyên
+ok  mục agent đã xong cũng được giữ
+ok  mục chưa xong không mang sang (sẽ sinh lại)
+ok  chỉ yêu cầu chưa xong cần sinh lại
+=== Xong. Mọi dòng phải bắt đầu bằng "ok". ===

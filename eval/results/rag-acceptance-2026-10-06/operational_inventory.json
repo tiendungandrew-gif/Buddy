@@ -1,0 +1,13 @@
+{
+  "employees": 6,
+  "operational_database_preserved": true,
+  "captured_at": "2026-10-06T04:14:19.4463018Z",
+  "staging_chunks": 6,
+  "active_documents": 1,
+  "staging_documents": 2,
+  "source_organization": "BX",
+  "database": "operational (read only)",
+  "active_chunks": 1,
+  "embedding_dimensions": 1024,
+  "embedding_model": "local:AITeamVN/Vietnamese_Embedding_v2"
+}

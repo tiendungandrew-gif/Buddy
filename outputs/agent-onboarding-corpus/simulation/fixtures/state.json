@@ -1,0 +1,77 @@
+{
+  "synthetic": true,
+  "as_of": "2026-09-30T09:00:00+07:00",
+  "timezone": "Asia/Bangkok",
+  "tasks": [
+    {
+      "id": "T-N01",
+      "employee_id": "SIM-N01",
+      "template_item_id": "nurse-PRACTICE",
+      "status": "waiting_approval",
+      "evidence": "SIM-EVIDENCE-001",
+      "verifier": "SIM-MENTOR"
+    },
+    {
+      "id": "T-S01",
+      "employee_id": "SIM-S01",
+      "template_item_id": "student-ORIENT",
+      "status": "done",
+      "verified_by": "SIM-MENTOR",
+      "completed_at": "2026-09-28T08:30:00+07:00"
+    },
+    {
+      "id": "T-A01",
+      "employee_id": "SIM-A01",
+      "template_item_id": "admin-READ",
+      "status": "pending"
+    }
+  ],
+  "requests": [
+    {
+      "id": "REQ-N01",
+      "employee_id": "SIM-N01",
+      "system": "HIS-SANDBOX",
+      "status": "approved",
+      "approved_by": "SIM-M01",
+      "fulfilled_at": null
+    },
+    {
+      "id": "REQ-S01",
+      "employee_id": "SIM-S01",
+      "system": "TRAINING-VIEW",
+      "status": "fulfilled",
+      "approved_by": "SIM-EDU",
+      "fulfilled_by": "SIM-IT",
+      "fulfilled_at": "2026-09-29T10:00:00+07:00"
+    }
+  ],
+  "schedules": [
+    {
+      "employee_id": "SIM-N01",
+      "date": "2026-09-30",
+      "start": "13:00",
+      "end": "17:00",
+      "events": [
+        "13:30 gặp SIM-MENTOR"
+      ]
+    },
+    {
+      "employee_id": "SIM-S01",
+      "date": "2026-09-30",
+      "start": "07:45",
+      "end": "11:00",
+      "events": [
+        "08:00 định hướng tại khoa Nội"
+      ]
+    },
+    {
+      "employee_id": "SIM-A01",
+      "date": "2026-09-30",
+      "start": "08:00",
+      "end": "17:00",
+      "events": [
+        "09:00 đọc nội quy"
+      ]
+    }
+  ]
+}

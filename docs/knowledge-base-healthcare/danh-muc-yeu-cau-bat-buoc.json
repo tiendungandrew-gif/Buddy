@@ -1,0 +1,1115 @@
+{
+  "catalog_id": "P145-HC-REQUIREMENTS",
+  "version": "1.1",
+  "compiled_on": "2026-10-08",
+  "status": "reference_pending_facility_approval",
+  "scope": "Bệnh viện và phòng khám tại Việt Nam",
+  "rule": "Chỉ đánh dấu một mục là bắt buộc trong lộ trình sau khi xác minh điều kiện áp dụng, nguồn đang hiệu lực và người có thẩm quyền của cơ sở duyệt. Không tự suy ra số ngày từ ngày bắt đầu làm việc.",
+  "role_codes": {
+    "all": "Mọi nhân viên",
+    "practitioner": "Người hành nghề khám bệnh, chữa bệnh",
+    "doctor": "Bác sĩ",
+    "nurse": "Điều dưỡng",
+    "midwife": "Hộ sinh",
+    "pharmacy": "Nhân viên dược",
+    "lab": "Nhân viên xét nghiệm",
+    "imaging": "Nhân viên chẩn đoán hình ảnh",
+    "rehab": "Nhân viên phục hồi chức năng",
+    "frontdesk": "Lễ tân và chăm sóc khách hàng",
+    "finance": "Thu ngân, tài chính và bảo hiểm",
+    "hr": "Nhân sự và đào tạo",
+    "it": "CNTT và quản trị dữ liệu",
+    "cleaning": "Vệ sinh, môi trường và chất thải",
+    "security": "Bảo vệ",
+    "manager": "Quản lý khoa/phòng hoặc chi nhánh",
+    "ipc": "Người phụ trách kiểm soát nhiễm khuẩn"
+  },
+  "requirements": [
+    {
+      "id": "YC-001",
+      "group": "Nền chung",
+      "title": "Hoàn thành huấn luyện an toàn, vệ sinh lao động phù hợp công việc",
+      "basis": "legal_prerequisite",
+      "roles": [
+        "all"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có quan hệ làm việc tại cơ sở và thuộc nhóm đối tượng phải được huấn luyện theo vị trí.",
+      "trigger": "Trước khi bố trí làm công việc tương ứng; huấn luyện lại theo trường hợp pháp luật quy định.",
+      "action": "Nhân sự/đầu mối an toàn xác định nhóm huấn luyện; nhân viên tham dự, kiểm tra nếu thuộc nhóm phải kiểm tra.",
+      "evidence": "Hồ sơ huấn luyện, kết quả kiểm tra và giấy chứng nhận/thẻ an toàn nếu nhóm công việc yêu cầu.",
+      "verifier": "Đầu mối an toàn, vệ sinh lao động hoặc HR được phân quyền",
+      "handbook_chapters": [
+        2,
+        9
+      ],
+      "authority": "Luật An toàn, vệ sinh lao động 84/2015/QH13, Điều 14",
+      "authority_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-toanvan.aspx?ItemID=70811",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi bố trí làm công việc tương ứng; huấn luyện lại theo trường hợp pháp luật quy định.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-002",
+      "group": "Nền chung",
+      "title": "Xác minh thẻ an toàn cho công việc có yêu cầu nghiêm ngặt",
+      "basis": "legal_prerequisite",
+      "roles": [
+        "all"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Công việc thực tế nằm trong danh mục công việc có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động; chức danh đơn thuần không đủ để kết luận.",
+      "trigger": "Trước khi bố trí thực hiện công việc có yêu cầu nghiêm ngặt.",
+      "action": "Đối chiếu công việc với danh mục áp dụng, tổ chức huấn luyện và xác minh thẻ an toàn của người làm việc.",
+      "evidence": "Danh mục công việc được đối chiếu, kết quả huấn luyện và thẻ an toàn hợp lệ.",
+      "verifier": "Đầu mối an toàn, vệ sinh lao động",
+      "handbook_chapters": [
+        9,
+        12
+      ],
+      "authority": "Luật An toàn, vệ sinh lao động 84/2015/QH13, Điều 14 khoản 2",
+      "authority_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-toanvan.aspx?ItemID=70811",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi bố trí thực hiện công việc có yêu cầu nghiêm ngặt.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-003",
+      "group": "Điều kiện hành nghề",
+      "title": "Xác minh giấy phép hành nghề và điều kiện hành nghề",
+      "basis": "legal_prerequisite",
+      "roles": [
+        "practitioner"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Người được giao hành nghề khám bệnh, chữa bệnh; xử lý riêng các ngoại lệ luật định về người thực hành dưới giám sát và chứng chỉ hành nghề cấp trước năm 2024 theo quy định chuyển tiếp.",
+      "trigger": "Trước khi giao việc khám bệnh, chữa bệnh theo tư cách người hành nghề độc lập.",
+      "action": "Đối chiếu giấy phép còn hiệu lực, chức danh, điều kiện sức khỏe, ngôn ngữ và tình trạng không bị cấm hành nghề. Với chứng chỉ hành nghề cũ, kiểm tra thời điểm cấp, tình trạng chuyển đổi, đình chỉ hoặc thu hồi theo quy định chuyển tiếp trước khi kết luận.",
+      "evidence": "Bản đối chiếu giấy phép hoặc chứng chỉ hành nghề cũ, tình trạng chuyển tiếp và điều kiện hành nghề với hồ sơ gốc/hệ thống cơ quan có thẩm quyền.",
+      "verifier": "HR và người phụ trách chuyên môn",
+      "handbook_chapters": [
+        2,
+        6
+      ],
+      "authority": "Luật Khám bệnh, chữa bệnh hợp nhất 26/VBHN-VPQH, Điều 19-20 và Điều 121 về chứng chỉ hành nghề cũ",
+      "authority_url": "https://vanban.chinhphu.vn/?classid=0&docid=217083&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi giao việc khám bệnh, chữa bệnh theo tư cách người hành nghề độc lập.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-004",
+      "group": "Điều kiện hành nghề",
+      "title": "Xác minh đăng ký hành nghề tại đúng cơ sở, địa điểm và thời gian",
+      "basis": "legal_prerequisite",
+      "roles": [
+        "practitioner"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Người hành nghề thuộc diện phải đăng ký; kiểm tra ngoại lệ luật định trước khi kết luận.",
+      "trigger": "Trước khi cho phép hành nghề theo lịch và địa điểm phân công.",
+      "action": "Đối chiếu thông tin đăng ký hành nghề với cơ sở, địa điểm, thời gian và lịch phân công hiện hành.",
+      "evidence": "Xác nhận đăng ký hành nghề và bản đối chiếu lịch/địa điểm.",
+      "verifier": "HR và người phụ trách chuyên môn",
+      "handbook_chapters": [
+        2,
+        6
+      ],
+      "authority": "Luật Khám bệnh, chữa bệnh hợp nhất 26/VBHN-VPQH, Điều 19 và 36",
+      "authority_url": "https://vanban.chinhphu.vn/?classid=0&docid=217083&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi cho phép hành nghề theo lịch và địa điểm phân công.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-005",
+      "group": "Điều kiện hành nghề",
+      "title": "Đối chiếu phạm vi cá nhân, kỹ thuật cơ sở và phân công",
+      "basis": "legal_derived_gate",
+      "roles": [
+        "practitioner"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Mỗi khi giao một nhóm kỹ thuật hoặc thay đổi vị trí/khoa/địa điểm hành nghề.",
+      "trigger": "Trước khi thực hiện độc lập nhóm kỹ thuật được giao.",
+      "action": "Người phụ trách chuyên môn đối chiếu phạm vi hành nghề cá nhân, kỹ thuật cơ sở được phép và văn bản phân công/giám sát.",
+      "evidence": "Bảng đối chiếu phạm vi, danh mục kỹ thuật và quyết định phân công hoặc giám sát.",
+      "verifier": "Người phụ trách chuyên môn",
+      "handbook_chapters": [
+        1,
+        6,
+        13
+      ],
+      "authority": "Luật Khám bệnh, chữa bệnh hợp nhất 26/VBHN-VPQH, quy định về điều kiện và phạm vi hành nghề",
+      "authority_url": "https://vanban.chinhphu.vn/?classid=0&docid=217083&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi thực hiện độc lập nhóm kỹ thuật được giao.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-030",
+      "group": "Điều kiện hành nghề",
+      "title": "Đối chiếu văn bằng chuyên môn phù hợp chức danh được giao",
+      "basis": "legal_derived_gate",
+      "roles": [
+        "practitioner"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Vị trí khám bệnh, chữa bệnh yêu cầu văn bằng chuyên môn tương ứng; kiểm tra theo chức danh và trường hợp cấp phép thực tế, không suy giấy phép hành nghề từ văn bằng.",
+      "trigger": "Trước khi xác nhận hồ sơ đủ điều kiện cho chức danh và giao việc chuyên môn.",
+      "action": "HR đối chiếu tên người học, văn bằng, ngành/chuyên ngành, cơ sở cấp và chức danh dự kiến; kiểm tra bản gốc hoặc kênh xác minh của cơ sở cấp khi cần, chuyển trường hợp không khớp cho người phụ trách chuyên môn quyết định.",
+      "evidence": "Bản đối chiếu văn bằng với chức danh và kết quả xác minh hoặc biên bản xem bản gốc; lưu theo quy chế hồ sơ nhân sự.",
+      "verifier": "HR và người phụ trách chuyên môn",
+      "handbook_chapters": [
+        2,
+        6
+      ],
+      "authority": "Luật Khám bệnh, chữa bệnh hợp nhất 26/VBHN-VPQH, Điều 23-24 về văn bằng phù hợp trong lộ trình cấp phép; quy định chức danh cụ thể của cơ sở",
+      "authority_url": "https://vanban.chinhphu.vn/?classid=0&docid=217083&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi xác nhận hồ sơ đủ điều kiện cho chức danh và giao việc chuyên môn.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-006",
+      "group": "Nền chung",
+      "title": "Nhận hướng dẫn đường thoát hiểm và cách gọi hỗ trợ khẩn",
+      "basis": "local_policy_gate",
+      "roles": [
+        "all"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Làm việc trực tiếp tại địa điểm cơ sở; chỉ kích hoạt sau khi cơ sở ban hành nội dung định hướng.",
+      "trigger": "Trước ca làm trực tiếp đầu tiên tại địa điểm đó.",
+      "action": "Chỉ đúng lối thoát hiểm, điểm tập kết, số/kênh gọi hỗ trợ và người chỉ huy tại chỗ theo phương án của cơ sở.",
+      "evidence": "Biên bản định hướng hoặc xác nhận thực hành tại địa điểm.",
+      "verifier": "Quản lý trực tiếp hoặc đầu mối an toàn",
+      "handbook_chapters": [
+        2,
+        12
+      ],
+      "authority": "Phương án khẩn cấp và quy định PCCC của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước ca làm trực tiếp đầu tiên tại địa điểm đó.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-007",
+      "group": "Nền chung",
+      "title": "Xác nhận đã được hướng dẫn SOP áp dụng cho nhiệm vụ được giao",
+      "basis": "local_policy_gate",
+      "roles": [
+        "all"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có SOP hiện hành do cơ sở phê duyệt và nhiệm vụ thực tế khớp SOP đó.",
+      "trigger": "Trước khi tự thực hiện nhiệm vụ liên quan.",
+      "action": "Người mới tìm đúng phiên bản SOP, giải thích các điểm dừng và đầu mối hỏi khi tình huống vượt phạm vi.",
+      "evidence": "Phiếu đọc/kiểm tra hiểu SOP, phiên bản và xác nhận của người hướng dẫn.",
+      "verifier": "Quản lý trực tiếp hoặc người hướng dẫn",
+      "handbook_chapters": [
+        2,
+        13,
+        16,
+        17
+      ],
+      "authority": "SOP và quy chế đào tạo của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi tự thực hiện nhiệm vụ liên quan.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-008",
+      "group": "Nền chung",
+      "title": "Xác nhận quyền truy cập dữ liệu theo nhiệm vụ",
+      "basis": "local_policy_gate",
+      "roles": [
+        "all"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được cấp tài khoản hoặc quyền xem/sửa dữ liệu người bệnh, nhân sự, thanh toán hay hệ thống nội bộ.",
+      "trigger": "Trước khi kích hoạt quyền truy cập.",
+      "action": "Quản lý duyệt phạm vi tối thiểu; CNTT cấp đúng quyền; nhân viên nhận hướng dẫn bảo vệ tài khoản và kênh báo lộ dữ liệu.",
+      "evidence": "Phiếu yêu cầu/duyệt quyền, nhật ký cấp quyền và xác nhận hướng dẫn.",
+      "verifier": "Quản lý dữ liệu và CNTT được phân quyền",
+      "handbook_chapters": [
+        5,
+        11
+      ],
+      "authority": "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15; quy chế phân quyền của cơ sở",
+      "authority_url": "https://vanban.chinhphu.vn/?classid=1&docid=214590&pageid=27160&typegroupid=3",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi kích hoạt quyền truy cập.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-009",
+      "group": "Chăm sóc và an toàn",
+      "title": "Thực hành phòng ngừa nhiễm khuẩn theo vị trí làm việc",
+      "basis": "local_policy_gate",
+      "roles": [
+        "doctor",
+        "nurse",
+        "midwife",
+        "pharmacy",
+        "lab",
+        "imaging",
+        "rehab",
+        "cleaning"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có tiếp xúc người bệnh, mẫu, dụng cụ, khu chăm sóc hoặc chất thải; mức học theo rủi ro và SOP cơ sở.",
+      "trigger": "Trước thao tác đầu tiên thuộc phạm vi được giao.",
+      "action": "Trình diễn vệ sinh tay, lựa chọn bảo hộ, luồng sạch/bẩn và xử lý vật sắc nhọn/phơi nhiễm theo nhiệm vụ.",
+      "evidence": "Phiếu quan sát thực hành hoặc kết quả đào tạo theo SOP tại vị trí.",
+      "verifier": "Kiểm soát nhiễm khuẩn hoặc người hướng dẫn được giao",
+      "handbook_chapters": [
+        9
+      ],
+      "authority": "Thông tư 16/2018/TT-BYT; SOP kiểm soát nhiễm khuẩn của cơ sở",
+      "authority_url": "https://vbpl.vn/TW/Pages/vbpq-vanbanlienquan.aspx?ItemID=132194",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước thao tác đầu tiên thuộc phạm vi được giao.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-010",
+      "group": "Chăm sóc và an toàn",
+      "title": "Nhận diện và báo cáo sự cố y khoa đúng kênh",
+      "basis": "local_policy_gate",
+      "roles": [
+        "doctor",
+        "nurse",
+        "midwife",
+        "pharmacy",
+        "lab",
+        "imaging",
+        "rehab"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Làm việc trong chuỗi chăm sóc và có thể phát hiện sự cố; phải có kênh báo cáo thực tế của cơ sở.",
+      "trigger": "Trước ca chuyên môn đầu tiên; việc báo cáo khi sự cố xảy ra là quy tắc thường xuyên riêng.",
+      "action": "Phân biệt tình huống cần xử lý tức thời, báo cáo tự nguyện/bắt buộc và xác định đúng người nhận báo cáo tại cơ sở.",
+      "evidence": "Bài tình huống hoặc xác nhận hướng dẫn đường báo sự cố.",
+      "verifier": "Quản lý chất lượng hoặc quản lý chuyên môn",
+      "handbook_chapters": [
+        8,
+        17
+      ],
+      "authority": "Thông tư 43/2018/TT-BYT (đã hết hiệu lực một phần; đối chiếu nội dung hiện hành) và quy trình báo cáo sự cố của cơ sở",
+      "authority_url": "https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=137205&Keyword=",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước ca chuyên môn đầu tiên; việc báo cáo khi sự cố xảy ra là quy tắc thường xuyên riêng.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-011",
+      "group": "Bác sĩ",
+      "title": "Xác nhận cách lấy đồng ý và ghi hồ sơ cho kỹ thuật được giao",
+      "basis": "local_policy_gate",
+      "roles": [
+        "doctor"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Thực hiện khám, chỉ định hoặc thủ thuật cần đồng ý/ghi nhận theo quy định và SOP cơ sở.",
+      "trigger": "Trước lần đầu tự thực hiện kỹ thuật hoặc quy trình tương ứng.",
+      "action": "Chỉ ra người có quyền đồng ý, mẫu đang dùng, cách giải thích và ghi nhận trong hồ sơ; thực hành theo tình huống đã duyệt.",
+      "evidence": "Phiếu đánh giá hồ sơ/tình huống và xác nhận năng lực.",
+      "verifier": "Trưởng khoa hoặc người phụ trách chuyên môn",
+      "handbook_chapters": [
+        5,
+        7,
+        11
+      ],
+      "authority": "Luật Khám bệnh, chữa bệnh; SOP chuyên môn của cơ sở",
+      "authority_url": "https://vanban.chinhphu.vn/?classid=0&docid=217083&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước lần đầu tự thực hiện kỹ thuật hoặc quy trình tương ứng.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-012",
+      "group": "Bác sĩ",
+      "title": "Đánh giá kê đơn và chỉ định theo quyền được phân công",
+      "basis": "local_policy_gate",
+      "roles": [
+        "doctor"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được giao quyền kê đơn/chỉ định trên hồ sơ hoặc phần mềm của cơ sở.",
+      "trigger": "Trước khi kích hoạt quyền kê đơn/chỉ định độc lập.",
+      "action": "Đối chiếu phạm vi, biểu mẫu/phần mềm, nguyên tắc kiểm tra dị ứng, tương tác và điểm chuyển dược lâm sàng theo SOP.",
+      "evidence": "Kết quả đánh giá tình huống hoặc xác nhận thao tác trên môi trường đào tạo.",
+      "verifier": "Trưởng khoa và đầu mối dược được giao",
+      "handbook_chapters": [
+        10,
+        17
+      ],
+      "authority": "Quy chế kê đơn và SOP dược của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi kích hoạt quyền kê đơn/chỉ định độc lập.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-013",
+      "group": "Điều dưỡng và hộ sinh",
+      "title": "Xác nhận năng lực bàn giao và ghi chăm sóc",
+      "basis": "local_policy_gate",
+      "roles": [
+        "nurse",
+        "midwife"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có nhiệm vụ chăm sóc hoặc bàn giao người bệnh; đối với bệnh viện áp dụng thêm quy định điều dưỡng bệnh viện.",
+      "trigger": "Trước ca chăm sóc độc lập đầu tiên.",
+      "action": "Thực hành một tình huống bàn giao có người nhận, tình trạng người bệnh, việc chưa hoàn tất và dấu hiệu cần báo; ghi nhận đúng hồ sơ.",
+      "evidence": "Phiếu quan sát hoặc hồ sơ mẫu đã khử định danh, người hướng dẫn xác nhận.",
+      "verifier": "Điều dưỡng trưởng/người quản lý chuyên môn",
+      "handbook_chapters": [
+        6,
+        7,
+        14
+      ],
+      "authority": "Thông tư 31/2021/TT-BYT đối với bệnh viện; SOP chăm sóc của cơ sở",
+      "authority_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152956",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước ca chăm sóc độc lập đầu tiên.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-014",
+      "group": "Điều dưỡng và hộ sinh",
+      "title": "Xác nhận năng lực dùng thuốc và thiết bị được giao",
+      "basis": "local_policy_gate",
+      "roles": [
+        "nurse",
+        "midwife"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có phân công chuẩn bị/sử dụng thuốc, bơm tiêm điện, máy truyền hoặc thiết bị chăm sóc cụ thể.",
+      "trigger": "Trước khi tự sử dụng thuốc hoặc vận hành thiết bị trong chăm sóc.",
+      "action": "Thực hành kiểm tra đúng người bệnh, chỉ định, thuốc/thiết bị, theo dõi và kênh báo bất thường theo SOP tương ứng.",
+      "evidence": "Phiếu đánh giá thao tác gắn với thiết bị/kỹ thuật và phiên bản SOP.",
+      "verifier": "Điều dưỡng trưởng hoặc người hướng dẫn được giao",
+      "handbook_chapters": [
+        10,
+        13,
+        14
+      ],
+      "authority": "SOP dùng thuốc và thiết bị của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi tự sử dụng thuốc hoặc vận hành thiết bị trong chăm sóc.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-015",
+      "group": "Điều dưỡng và hộ sinh",
+      "title": "Xác nhận đường báo động và chuyển tuyến sản - sơ sinh",
+      "basis": "local_policy_gate",
+      "roles": [
+        "midwife"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có dịch vụ sản/phụ khoa hoặc chăm sóc sơ sinh trong phạm vi được phép.",
+      "trigger": "Trước ca trực hoặc chăm sóc sản - sơ sinh độc lập đầu tiên.",
+      "action": "Chỉ ra dấu hiệu phải gọi trợ giúp, người tiếp nhận, khả năng xử trí và tuyến chuyển khi vượt phạm vi của cơ sở.",
+      "evidence": "Bài tình huống và xác nhận của người phụ trách sản/sơ sinh.",
+      "verifier": "Người phụ trách chuyên môn sản/sơ sinh",
+      "handbook_chapters": [
+        6,
+        14
+      ],
+      "authority": "SOP sản - sơ sinh và phương án chuyển tuyến của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước ca trực hoặc chăm sóc sản - sơ sinh độc lập đầu tiên.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-016",
+      "group": "Dược",
+      "title": "Thực hành thẩm định đơn thuốc ngoại trú trước cấp phát",
+      "basis": "local_policy_gate",
+      "roles": [
+        "pharmacy"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được phân công thẩm định đơn hoặc cấp phát thuốc ngoại trú và cơ sở có dịch vụ dược tương ứng.",
+      "trigger": "Trước khi thẩm định/cấp phát độc lập.",
+      "action": "Kiểm tra thông tin người bệnh, đơn, dị ứng/chống chỉ định, điểm cần hỏi lại người kê và cách ghi nhận kết quả theo SOP.",
+      "evidence": "Phiếu đánh giá ca mẫu và xác nhận quyền trên hệ thống dược.",
+      "verifier": "Người phụ trách khoa/bộ phận dược",
+      "handbook_chapters": [
+        10,
+        17
+      ],
+      "authority": "SOP thẩm định đơn thuốc ngoại trú của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi thẩm định/cấp phát độc lập.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-017",
+      "group": "Dược",
+      "title": "Thực hành tư vấn sử dụng thuốc ngoại trú",
+      "basis": "local_policy_gate",
+      "roles": [
+        "pharmacy"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được phân công tư vấn thuốc trực tiếp cho người bệnh.",
+      "trigger": "Trước buổi tư vấn độc lập đầu tiên.",
+      "action": "Giải thích cách dùng, lưu ý an toàn, dấu hiệu cần liên hệ lại và kiểm tra người bệnh đã hiểu bằng tình huống mẫu.",
+      "evidence": "Phiếu quan sát tư vấn và xác nhận năng lực.",
+      "verifier": "Người phụ trách khoa/bộ phận dược",
+      "handbook_chapters": [
+        10,
+        17
+      ],
+      "authority": "SOP tư vấn sử dụng thuốc ngoại trú của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước buổi tư vấn độc lập đầu tiên.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-018",
+      "group": "Xét nghiệm",
+      "title": "Đánh giá tiếp nhận mẫu, nhận diện và xử lý mẫu không đạt",
+      "basis": "local_policy_gate",
+      "roles": [
+        "lab"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có nhiệm vụ nhận, xử lý hoặc chạy xét nghiệm trên mẫu bệnh phẩm.",
+      "trigger": "Trước khi làm độc lập trên loại mẫu và kỹ thuật được giao.",
+      "action": "Thực hành đối chiếu người bệnh - chỉ định - nhãn mẫu, tiêu chí nhận/từ chối và thông báo mẫu không đạt.",
+      "evidence": "Phiếu đánh giá theo loại mẫu/kỹ thuật và nhật ký huấn luyện.",
+      "verifier": "Phụ trách phòng xét nghiệm",
+      "handbook_chapters": [
+        10,
+        14
+      ],
+      "authority": "Thông tư 49/2018/TT-BYT và SOP xét nghiệm của cơ sở",
+      "authority_url": "https://vbpl.vn/boyte/Pages/vbpq-print.aspx?ItemID=148065",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi làm độc lập trên loại mẫu và kỹ thuật được giao.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-019",
+      "group": "Xét nghiệm",
+      "title": "Xác nhận quyền vận hành, kiểm soát chất lượng và duyệt kết quả",
+      "basis": "local_policy_gate",
+      "roles": [
+        "lab"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có phân công vận hành thiết bị xét nghiệm, làm nội/ngoại kiểm hoặc xác nhận/trả kết quả.",
+      "trigger": "Trước khi kích hoạt đúng quyền vận hành hoặc duyệt kết quả.",
+      "action": "Đối chiếu đào tạo máy, kiểm soát chất lượng, cách xử lý sai lệch và quyền ký/duyệt theo vị trí.",
+      "evidence": "Bảng năng lực từng kỹ thuật, nhật ký QC và phiếu duyệt quyền hệ thống.",
+      "verifier": "Phụ trách phòng xét nghiệm",
+      "handbook_chapters": [
+        10,
+        14
+      ],
+      "authority": "Thông tư 01/2013/TT-BYT đã sửa đổi và SOP xét nghiệm của cơ sở",
+      "authority_url": "https://vanban.chinhphu.vn/?docid=218704&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi kích hoạt đúng quyền vận hành hoặc duyệt kết quả.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-020",
+      "group": "Chẩn đoán hình ảnh",
+      "title": "Xác nhận năng lực và quyền vận hành thiết bị chẩn đoán hình ảnh",
+      "basis": "local_policy_gate",
+      "roles": [
+        "imaging"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được giao máy hoặc kỹ thuật chẩn đoán hình ảnh cụ thể; bức xạ/MRI cần thêm điều kiện chuyên ngành áp dụng.",
+      "trigger": "Trước khi vận hành độc lập thiết bị/kỹ thuật tương ứng.",
+      "action": "Xác nhận cấu hình máy, kiểm tra trước dùng, an toàn người bệnh, điểm dừng và người hỗ trợ khi bất thường.",
+      "evidence": "Phiếu đào tạo theo máy/kỹ thuật và quyết định cấp quyền vận hành.",
+      "verifier": "Phụ trách chẩn đoán hình ảnh và an toàn thiết bị",
+      "handbook_chapters": [
+        10,
+        14
+      ],
+      "authority": "SOP thiết bị và yêu cầu chuyên ngành của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi vận hành độc lập thiết bị/kỹ thuật tương ứng.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-021",
+      "group": "Phục hồi chức năng",
+      "title": "Xác nhận kỹ thuật trị liệu và thiết bị theo phạm vi được giao",
+      "basis": "local_policy_gate",
+      "roles": [
+        "rehab"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được giao kỹ thuật phục hồi chức năng hoặc thiết bị trị liệu cụ thể.",
+      "trigger": "Trước khi can thiệp độc lập.",
+      "action": "Đánh giá người bệnh, chống chỉ định theo SOP, giám sát trong buổi trị liệu và cách chuyển lại người chỉ định khi có bất thường.",
+      "evidence": "Bảng năng lực kỹ thuật và phiếu quan sát buổi trị liệu mẫu.",
+      "verifier": "Phụ trách phục hồi chức năng",
+      "handbook_chapters": [
+        6,
+        14
+      ],
+      "authority": "SOP phục hồi chức năng và danh mục kỹ thuật cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi can thiệp độc lập.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-022",
+      "group": "Tiếp đón và tài chính",
+      "title": "Thực hành xác minh người bệnh và chuyển tình huống cần ưu tiên",
+      "basis": "local_policy_gate",
+      "roles": [
+        "frontdesk"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có nhiệm vụ đăng ký khám, điều phối lượt khám hoặc tiếp xúc trực tiếp người bệnh.",
+      "trigger": "Trước khi trực quầy độc lập.",
+      "action": "Đối chiếu thông tin nhận diện; chỉ đúng kênh gọi lâm sàng khi có dấu hiệu cần xử lý sớm; không tự đưa quyết định chuyên môn.",
+      "evidence": "Kết quả tình huống mô phỏng và phiếu xác nhận của quản lý tiếp đón.",
+      "verifier": "Quản lý tiếp đón hoặc điều dưỡng phụ trách phân luồng",
+      "handbook_chapters": [
+        7,
+        14
+      ],
+      "authority": "Quy trình tiếp đón và phân luồng của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi trực quầy độc lập.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-023",
+      "group": "Tiếp đón và tài chính",
+      "title": "Xác nhận quyền xử lý thanh toán và bảo hiểm",
+      "basis": "local_policy_gate",
+      "roles": [
+        "finance"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có nhiệm vụ thu tiền, lập chứng từ hoặc xử lý quyền lợi bảo hiểm.",
+      "trigger": "Trước khi tự xử lý giao dịch hoặc duyệt chứng từ.",
+      "action": "Thực hành đối chiếu người bệnh, dịch vụ, chứng từ, quyền truy cập và đường chuyển sai lệch theo quy trình tài chính.",
+      "evidence": "Phiếu cấp quyền và kết quả kiểm tra giao dịch mẫu.",
+      "verifier": "Phụ trách tài chính/bảo hiểm",
+      "handbook_chapters": [
+        3,
+        14
+      ],
+      "authority": "Quy chế tài chính và quy trình bảo hiểm của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi tự xử lý giao dịch hoặc duyệt chứng từ.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-024",
+      "group": "Quản trị và hỗ trợ",
+      "title": "Đối chiếu hồ sơ hành nghề trước khi giao việc chuyên môn",
+      "basis": "local_policy_gate",
+      "roles": [
+        "hr"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "HR/đào tạo được phân công xử lý hồ sơ người hành nghề mới.",
+      "trigger": "Trước khi chuyển hồ sơ sang bước phân công chuyên môn hoặc cấp quyền.",
+      "action": "Kiểm tra đủ nguồn hồ sơ, ghi kết quả xác minh và chuyển người phụ trách chuyên môn duyệt phạm vi.",
+      "evidence": "Nhật ký đối chiếu hồ sơ và chữ ký/duyệt chuyên môn.",
+      "verifier": "Quản lý HR và người phụ trách chuyên môn",
+      "handbook_chapters": [
+        2,
+        6,
+        14
+      ],
+      "authority": "Quy trình tiếp nhận và phân công của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi chuyển hồ sơ sang bước phân công chuyên môn hoặc cấp quyền.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-025",
+      "group": "Quản trị và hỗ trợ",
+      "title": "Kiểm tra phê duyệt trước khi cấp quyền hệ thống",
+      "basis": "local_policy_gate",
+      "roles": [
+        "it"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "CNTT được giao tạo tài khoản hoặc sửa quyền truy cập dữ liệu.",
+      "trigger": "Trước khi cấp/mở rộng quyền cho nhân viên.",
+      "action": "Đối chiếu phiếu phê duyệt, vai trò, khoa/chi nhánh, thời hạn và nguyên tắc quyền tối thiểu; lưu nhật ký thay đổi.",
+      "evidence": "Phiếu duyệt quyền, nhật ký cấp quyền và kết quả kiểm tra sau cấp.",
+      "verifier": "Quản lý CNTT hoặc chủ dữ liệu",
+      "handbook_chapters": [
+        11,
+        14
+      ],
+      "authority": "Quy chế bảo vệ dữ liệu và phân quyền của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi cấp/mở rộng quyền cho nhân viên.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-026",
+      "group": "Quản trị và hỗ trợ",
+      "title": "Thực hành phân loại và bàn giao chất thải y tế theo khu vực",
+      "basis": "local_policy_gate",
+      "roles": [
+        "cleaning"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Có nhiệm vụ thu gom, vận chuyển hoặc quản lý chất thải y tế.",
+      "trigger": "Trước ca xử lý chất thải độc lập đầu tiên.",
+      "action": "Chọn đúng bao bì/thiết bị chứa, tuyến vận chuyển, điểm bàn giao và cách báo khi tràn đổ hoặc vật sắc nhọn.",
+      "evidence": "Phiếu quan sát tại đúng khu vực và xác nhận của người phụ trách môi trường.",
+      "verifier": "Phụ trách môi trường/kiểm soát nhiễm khuẩn",
+      "handbook_chapters": [
+        9,
+        12,
+        14
+      ],
+      "authority": "Thông tư 20/2021/TT-BYT và quy trình chất thải của cơ sở",
+      "authority_url": "https://vanban.chinhphu.vn/?docid=204797&pageid=27160",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước ca xử lý chất thải độc lập đầu tiên.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-027",
+      "group": "Quản trị và hỗ trợ",
+      "title": "Xác nhận kịch bản an ninh và hỗ trợ khẩn cấp tại địa điểm",
+      "basis": "local_policy_gate",
+      "roles": [
+        "security"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được giao trực cổng, khu khám, cấp cứu hoặc bảo vệ tài sản/người bệnh.",
+      "trigger": "Trước ca trực an ninh độc lập đầu tiên.",
+      "action": "Chỉ đúng cách gọi hỗ trợ, bảo vệ lối cấp cứu, kiểm soát ra vào và bàn giao tình huống đe dọa an toàn.",
+      "evidence": "Bài tình huống tại địa điểm và sổ bàn giao ca.",
+      "verifier": "Chỉ huy bảo vệ/quản lý cơ sở",
+      "handbook_chapters": [
+        12,
+        14
+      ],
+      "authority": "Phương án an ninh và khẩn cấp của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước ca trực an ninh độc lập đầu tiên.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-028",
+      "group": "Quản trị và hỗ trợ",
+      "title": "Xác nhận năng lực trước khi cho nhân viên làm độc lập",
+      "basis": "local_policy_gate",
+      "roles": [
+        "manager"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Quản lý được giao quyền phân công người mới vào kỹ thuật, thiết bị hoặc ca trực có rủi ro.",
+      "trigger": "Trước khi ký phân công làm độc lập hoặc cấp quyền tương ứng.",
+      "action": "Xem bằng chứng đào tạo, đánh giá thực hành, phạm vi hành nghề và nhu cầu giám sát; ghi quyết định đạt/chưa đạt.",
+      "evidence": "Bảng năng lực có ngày, người đánh giá và quyết định phân công.",
+      "verifier": "Người phụ trách chuyên môn cấp trên hoặc quản lý được ủy quyền",
+      "handbook_chapters": [
+        6,
+        13,
+        14
+      ],
+      "authority": "Quy chế phân công và đánh giá năng lực của cơ sở đã phê duyệt",
+      "authority_url": null,
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi ký phân công làm độc lập hoặc cấp quyền tương ứng.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    },
+    {
+      "id": "YC-029",
+      "group": "Quản trị và hỗ trợ",
+      "title": "Xác nhận nhiệm vụ kiểm soát nhiễm khuẩn theo phân công",
+      "basis": "local_policy_gate",
+      "roles": [
+        "ipc"
+      ],
+      "facility_types": [
+        "hospital",
+        "clinic"
+      ],
+      "condition": "Được bổ nhiệm vào bộ phận/mạng lưới kiểm soát nhiễm khuẩn; cơ cấu và chương trình theo quy mô cơ sở.",
+      "trigger": "Trước khi tự thực hiện giám sát hoặc đào tạo trong phạm vi phân công.",
+      "action": "Xác nhận đào tạo phù hợp, quy trình giám sát, cách phản hồi và tuyến báo nguy cơ nhiễm khuẩn.",
+      "evidence": "Hồ sơ đào tạo và phân công nhiệm vụ kiểm soát nhiễm khuẩn.",
+      "verifier": "Người phụ trách kiểm soát nhiễm khuẩn/quản lý chuyên môn",
+      "handbook_chapters": [
+        9,
+        13,
+        14
+      ],
+      "authority": "Thông tư 16/2018/TT-BYT và quy chế KSNK của cơ sở",
+      "authority_url": "https://vbpl.vn/TW/Pages/vbpq-vanbanlienquan.aspx?ItemID=132194",
+      "deadline": {
+        "kind": "event_based",
+        "event": "Trước khi tự thực hiện giám sát hoặc đào tạo trong phạm vi phân công.",
+        "offset_days": null
+      },
+      "approval": {
+        "status": "pending_facility_review",
+        "approved_by": null,
+        "effective_from": null
+      }
+    }
+  ],
+  "continuous_rules_not_onboarding_tasks": [
+    {
+      "id": "QT-001",
+      "rule": "Giữ bí mật và chỉ truy cập dữ liệu đúng nhiệm vụ",
+      "handbook_chapters": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": "QT-002",
+      "rule": "Vệ sinh tay và dùng phương tiện phòng hộ đúng thời điểm",
+      "handbook_chapters": [
+        9
+      ]
+    },
+    {
+      "id": "QT-003",
+      "rule": "Nhận diện, xử lý tức thời và báo cáo sự cố y khoa theo phân loại",
+      "handbook_chapters": [
+        8,
+        17
+      ]
+    },
+    {
+      "id": "QT-004",
+      "rule": "Dừng và hỏi người có thẩm quyền khi công việc vượt phạm vi hoặc chưa rõ chỉ định",
+      "handbook_chapters": [
+        6,
+        15
+      ]
+    },
+    {
+      "id": "QT-005",
+      "rule": "Xác minh đúng người bệnh, chỉ định, thuốc, mẫu hoặc thiết bị trước thao tác",
+      "handbook_chapters": [
+        7,
+        10
+      ]
+    }
+  ],
+  "system_use": "candidate_only_until_facility_approval"
+}
